@@ -1,0 +1,400 @@
+<!-- <?php
+
+function validate_url($url) {
+    $path = parse_url($url, PHP_URL_PATH);
+    $encoded_path = array_map('urlencode', explode('/', $path));
+    $url = str_replace($path, implode('/', $encoded_path), $url);
+
+    return filter_var($url, FILTER_VALIDATE_URL) ? true : false;
+}
+
+// example
+if(!validate_url("http://somedomain.com/some/path/file1.jpg")) {
+    echo "NOT A URL";
+}
+else {
+    echo "IS A URL";
+}
+
+?> -->
+
+<html lang="en-gb" class=" js flexbox canvas canvastext webgl no-touch geolocation postmessage websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths js flexbox canvas canvastext webgl no-touch geolocation postmessage websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths" style="">
+<!--<![endif]-->
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Prakash Rabidas</title>
+	<meta name="description" content="">
+	<meta name="author" content="">
+	<!--[if lt IE 9]>
+	    <script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+	<![endif]-->
+	<link rel="shortcut icon" href="../images/favicon_io/favicon-16x16.png" type="image/x-icon">
+	<link id="default-css" rel="stylesheet" href="style.css" type="text/css" media="all">
+	<link href="css/animations.css" rel="stylesheet" type="text/css" media="all">
+	<link id="shortcodes-css" href="css/shortcodes.css" rel="stylesheet" type="text/css" media="all">
+	<link id="skin-css" href="skins/skyblue/style.css" rel="stylesheet" media="all">
+	<link href="css/isotope.css" rel="stylesheet" type="text/css" media="all">
+	<link href="css/prettyPhoto.css" rel="stylesheet" type="text/css">
+	<link href="css/pace.css" rel="stylesheet" type="text/css">
+	<link rel="stylesheet" href="css/responsive.css" type="text/css" media="all">
+	<link id="light-dark-css" href="dark/dark.css" rel="stylesheet" media="all">
+	<link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
+	<script src="js/modernizr.js"></script>
+	<script>
+		function goToHome() {
+		  location.replace("https://www.prakashrabidas.in/")
+		}
+	</script>
+</head>
+
+<body class="pace-done" data-new-gr-c-s-check-loaded="14.1067.0" data-gr-ext-installed="">
+	<div class="loader-wrapper" style="display: none;">
+		<div id="large-header" class="large-header">
+			<h1 class="loader-title"><span>Red</span> Art</h1> </div>
+	</div>
+	<!-- **DT Style Picker Wrapper** -->
+	<!-- **DT Style Picker Wrapper - End** -->
+	<div class="wrapper">
+		<div class="inner-wrapper">
+			<div id="header-wrapper" class="dt-sticky-menu">
+				<nav id="main-menu">
+					<div id="dt-menu-toggle" class="dt-menu-toggle"> Menu <span class="dt-menu-toggle-icon"></span> </div>
+					<ul class="menu type1">
+						<li class="menu-item-simple-parent"> <a href="../index.html#home-section">Home <span class="fa fa-user-secret"></span></a> </li>
+						<li class="menu-item-simple-parent"> <a href="../index.html#about-section">About <span class="fa fa-map-marker"></span></a> </li>
+						<li class="menu-item-simple-parent"> <a href="../index.html#blog-section">Blog <span class="fa fa-map-marker"></span></a> </li>
+						<li class="menu-item-simple-parent"> <a href="../index.html#contact-section">Contact <span class="fa fa-map-marker"></span></a> </li>
+					</ul>
+				</nav>
+			</div>
+			<div id="main">
+				<section id="primary" class="content-full-width">
+					<div class="dt-sc-hr-invisible-small"></div>
+					<div class="fullwidth-section">
+						<div class="container">
+							<div class="main-title pullDown" data-animation="pulicolDown" data-delay="100">
+								<h2 class="aligncenter"> Art Gallery </h2>
+								<p>“ Art washes away from the soul the dust of everyday life.” — Pablo Picasso</p>
+							</div>
+						</div>
+						<div class="dt-sc-sorting-container"> 
+							<a onclick="goToHome()" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn active-sort" data-animation="fadeIn" data-delay="100"><span class="fa fa-home" style="font-size:18px; color: blueviolet;"></span></a> 
+							<a data-filter="*" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn active-sort" data-animation="fadeIn" data-delay="100">All</a> 
+							<a data-filter=".landscape" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn" data-animation="fadeIn" data-delay="200">Landscape</a> 
+							<a data-filter=".portrait" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn" data-animation="fadeIn" data-delay="300">Portrait</a> 
+							<a data-filter=".abstract" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn" data-animation="fadeIn" data-delay="400">Abstract</a> 
+							<a data-filter=".still-life" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn" data-animation="fadeIn" data-delay="500">Still life</a>
+							<!-- <a data-filter=".indian" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn" data-animation="fadeIn" data-delay="500">Indian</a>
+							<a data-filter=".digital" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn" data-animation="fadeIn" data-delay="500">Digital</a>  -->
+						</div>
+
+						
+
+						<div class="portfolio-fullwidth">
+							<div class="portfolio-grid">
+								<div class="dt-sc-portfolio-container isotope" style="position: relative; overflow: hidden; height: 366px;">
+
+									<!-- Painting Starts from here -->
+									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
+										<figure> <img src="../images/gallery/Paintings_2022_1.jpeg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings_2022_1.jpeg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Portrait</h5>
+														<p>August 28, 2022</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
+										<figure> <img src="../images/gallery/Paintings(43).jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(43).jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Portrait</h5>
+														<p>October 22, 2017</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
+										<figure> <img src="../images/gallery/sktech_1.jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/sktech_1.jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Portrait</h5>
+														<p>May 26, 2016</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio landscape dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
+										<figure> <img src="images/portfolio-images/Paintings(1).jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="images/portfolio-images/Paintings(1).jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Landscape</h5>
+														<p>February 20, 2008</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio landscape dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
+										<figure> <img src="../images/gallery/Paintings(12).jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(12).jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Landscape</h5>
+														<p>May 10, 2009</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
+										<figure> <img src="../images/gallery/Paintings(14).jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(14).jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Portrait</h5>
+														<p>September 17, 2009</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio landscape dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
+										<figure> <img src="../images/gallery/Paintings(13).jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(13).jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Landscape</h5>
+														<p>August 10, 2009</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio landscape dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
+										<figure> <img src="../images/gallery/Paintings(15).jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(15).jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Landscape</h5>
+														<p>October 12, 2009</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
+										<figure> <img src="../images/gallery/Paintings(3).jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(3).jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Portrait</h5>
+														<p>November 26, 2008</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
+										<figure> <img src="../images/gallery/Paintings(34).jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(34).jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Portrait</h5>
+														<p>November 26, 2008</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio still-life dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(0px, 244px, 0px);">
+										<figure> <img src="../images/gallery/Paintings(11).jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(11).jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Still Life</h5>
+														<p>December 15, 2007</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio landscape dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
+										<figure> <img src="../images/gallery/Paintings(5).jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(5).jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Landscape</h5>
+														<p>March 05, 2012</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio portrait abstract landscapes dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
+										<figure> <img src="../images/gallery/pen_1.jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/pen_1.jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Abstract</h5>
+														<p>August 16, 2020</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									
+									
+									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(0px, 0px, 0px); opacity: 1;">
+										<figure> <img src="images/portfolio-images/img-1.jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="images/portfolio-images/img-1.jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Portrait</h5>
+														<p>December 15, 2018</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(1296px, 0px, 0px); opacity: 1;">
+										<figure> <img src="images/portfolio-images/img-4.jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="images/portfolio-images/img-4.jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Portrait</h5>
+														<p>March 03, 2018</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio abstract landscape dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(0px, 122px, 0px); opacity: 1;">
+										<figure> <img src="images/portfolio-images/img-5.jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="images/portfolio-images/img-5.jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Abstract</h5>
+														<p>December 16, 2017</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(432px, 122px, 0px); opacity: 1;">
+										<figure> <img src="images/portfolio-images/img-6.jpg" alt="" title="">
+											<figcaption>
+												<div class="portfolio-detail">
+													<div class="views">
+														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="images/portfolio-images/img-6.jpg"></a><span>17</span> </div>
+													<div class="portfolio-title">
+														<h5>Portrait</h5>
+														<p>April 06, 2019</p>
+													</div>
+												</div>
+											</figcaption>
+										</figure>
+									</div>
+
+									
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<footer id="footer" class="fadeIn" data-animation="fadeIn" data-delay="100">
+					<div class="container">
+					  <div class="copyright">
+						<ul class="footer-links">
+						  <li>
+							<a href="https://twitter.com/Rabidas_Prakash" target="_blank">
+								<span class="fa fa-twitter" style="font-size:36px"></span>
+							  </a>
+						  </li>
+						  <li>
+							<a href="https://www.facebook.com/light144/" target="_blank">
+								<span class="fa fa-facebook-official" style="font-size:36px"></span>
+							  </a>
+						  </li>
+						  <li>
+							<a href="https://www.instagram.com/__prakash_r__/" target="_blank">
+								<span class="fa fa-instagram" style="font-size:36px"></span>
+							  </a>
+						  </li>
+						  <li>
+							<a href="https://www.linkedin.com/in/prakash144/" target="_blank">
+								<span class="fa fa-linkedin-square" style="font-size:36px"></span>
+							  </a>
+						  </li>
+						</ul>
+						<p>Copyright © <script>
+							document.write(new Date().getFullYear());
+						  </script> <a href="../index.html">PrakashRabidas.in</a> - All Rights Reserved. </p>
+					  </div>
+					</div>
+				  </footer>
+			</div>
+		</div>
+	</div>
+	<script src="js/jquery-1.11.2.min.js" type="text/javascript"></script>
+	<script src="js/jquery.inview.js" type="text/javascript"></script>
+	<script src="js/jquery.viewport.js" type="text/javascript"></script>
+	<script type="text/javascript" src="js/jquery.isotope.min.js"></script>
+	<script src="js/jsplugins.js" type="text/javascript"></script>
+	<script src="js/jquery.prettyPhoto.js" type="text/javascript"></script>
+	<script src="js/jquery.validate.min.js" type="text/javascript"></script>
+	<script src="js/jquery.tipTip.minified.js" type="text/javascript"></script>
+	<script type="text/javascript" src="js/jquery.bxslider.min.js"></script>
+	<script src="js/controlpanel.js" type="text/javascript"></script>
+	<script src="js/custom.js"></script> <a href="#" id="toTop" style="display: none;"><span id="toTopHover"></span><span id="toTopHover" style="opacity: 0;"></span>To Top</a>
+	<div id="tiptip_holder" style="margin: 241px 0px 0px 1141px; display: none;" class="tip_top">
+		<div id="tiptip_arrow" style="margin-left: 13.5px; margin-top: 42px;">
+			<div id="tiptip_arrow_inner"></div>
+		</div>
+		<!-- <div id="tiptip_content">08</div> -->
+	</div>
+	<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration> <a href="#" id="toTop">To Top</a></body>
+	
+</html>
