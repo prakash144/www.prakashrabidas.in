@@ -619,6 +619,27 @@ body.is-ready .hero-word > span {
   transform: translateY(0);
 }
 
+/* Interactive particle wordmark */
+.hero-particle-canvas {
+  position: absolute;
+  top: -120px;
+  left: -160px;
+  z-index: 1;
+  width: calc(100% + 320px);
+  height: calc(100% + 240px);
+  pointer-events: none;
+}
+
+.has-particle-title .hero-word > span {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-particle-canvas {
+    display: none;
+  }
+}
+
 .hero-portrait {
   position: relative;
   z-index: 2;

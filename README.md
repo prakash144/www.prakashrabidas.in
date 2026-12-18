@@ -34,6 +34,7 @@ Personal portfolio, writing and art gallery of **Prakash** — Principal Softwar
 │   └── 404.css        # 404-specific styles
 ├── js/
 │   ├── main.js        # nav, theme, motion, reveal, counters, tabs, lightbox, transitions
+│   ├── hero-particles.js # hero wordmark particle scatter on pointer sweep
 │   ├── blogs.js       # filter/search, URL sync, share buttons, TOC highlight
 │   └── gallery.js     # artwork filtering with animated card entrance
 ├── images/
@@ -62,6 +63,6 @@ python3 -m http.server 8765
 
 - **Fonts:** Antonio (display) + Inter (body) via Google Fonts
 - **Accent:** `#5b62d6`
-- **Features:** editorial hero with portrait, dark/light mode toggle with saved preference, intro preloader, masked hero reveal, custom magnetic cursor, magnetic buttons, 3D card tilt, scroll progress bar, hero glow + portrait/scroll drift, giant editorial marquee, scroll reveals, split-word heading reveals, page transition curtain, animated counters, tabbed experience, accessible tabs, filterable gallery with animated card entrance and lightbox transitions, smooth FAQ accordion, blog filters/search with animated card entrance, essay TOC highlighting and share actions, reduced-motion support
+- **Features:** editorial hero with portrait, interactive particle wordmark (`SOFTWARE` / `ENGINEER` scatter on pointer sweep and drift back), dark/light mode toggle with saved preference, intro preloader, masked hero reveal, custom magnetic cursor, magnetic buttons, 3D card tilt, scroll progress bar, hero glow + portrait/scroll drift, giant editorial marquee, scroll reveals, split-word heading reveals, page transition curtain, animated counters, tabbed experience, accessible tabs, filterable gallery with animated card entrance and lightbox transitions, smooth FAQ accordion, blog filters/search with animated card entrance, essay TOC highlighting and share actions, reduced-motion support
 - **Layout:** on desktop the home story sections (Hero, Services, About, Experience, Gallery, Writing, FAQ, Contact) each fit one viewport below the sticky header with proximity scroll-snap; the experience timeline scrolls inside its panel. Mobile and tablet keep natural document flow.
-- **Motion:** pure CSS + vanilla JS, no animation libraries; all motion effects (preloader, cursor, tilt, parallax, marquee, split titles, page transitions) automatically disabled for `prefers-reduced-motion` and touch-specific effects disabled on touch devices
+- **Motion:** pure CSS + vanilla JS, no animation libraries; all motion effects (preloader, cursor, tilt, parallax, marquee, split titles, page transitions, hero particle wordmark) automatically disabled for `prefers-reduced-motion` and touch-specific effects disabled on touch devices. The hero wordmark renders static text for layout, SEO and accessibility; the particle canvas takes over only on fine-pointer devices after fonts and the intro reveal settle, and falls back to the DOM text otherwise.
