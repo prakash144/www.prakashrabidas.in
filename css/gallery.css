@@ -1,0 +1,182 @@
+/* Art Gallery page — extends css/style.css */
+
+.gallery-hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(44px, 6vw, 76px) 0 clamp(30px, 4vw, 46px);
+  isolation: isolate;
+}
+
+.gallery-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 560px;
+  height: 560px;
+  top: -320px;
+  right: -160px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(91, 98, 214, 0.16), transparent 68%);
+  pointer-events: none;
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.breadcrumb a {
+  color: var(--accent-strong);
+}
+
+.breadcrumb a:hover {
+  color: var(--ink);
+}
+
+.breadcrumb span[aria-hidden] {
+  color: var(--line);
+}
+
+.gallery-title {
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 14vw, 11rem);
+  font-weight: 700;
+  line-height: 0.82;
+  letter-spacing: -0.015em;
+  text-transform: lowercase;
+  color: var(--ink);
+}
+
+.gallery-title span {
+  color: var(--accent);
+}
+
+.gallery-quote {
+  margin-top: clamp(24px, 3.4vw, 36px);
+  font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.gallery-intro {
+  margin-top: 12px;
+  max-width: 640px;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.gallery-section {
+  padding: clamp(30px, 4vw, 48px) 0 clamp(72px, 9vw, 112px);
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  margin-bottom: 30px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 18px;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--pill);
+  background: var(--card);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.22s ease, color 0.22s ease,
+    border-color 0.22s ease, transform 0.22s var(--ease);
+}
+
+.filter-btn span {
+  display: inline-grid;
+  place-items: center;
+  min-width: 24px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: var(--pill);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.74rem;
+  font-weight: 600;
+  transition: background-color 0.22s ease, color 0.22s ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+  transform: translateY(-1px);
+}
+
+.filter-btn.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.filter-btn.is-active span {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.filter-count {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.art-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.art-grid .gallery-card {
+  aspect-ratio: 4 / 5;
+}
+
+.art-grid .gallery-card[hidden] {
+  display: none;
+}
+
+@media (max-width: 960px) {
+  .art-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 680px) {
+  .filter-count {
+    width: 100%;
+    order: 3;
+  }
+
+  .filter-btn {
+    padding: 9px 14px;
+    font-size: 0.84rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .art-grid {
+    gap: 12px;
+  }
+}
