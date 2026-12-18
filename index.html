@@ -73,7 +73,7 @@
   }
   </script>
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- Intro preloader -->
@@ -321,10 +321,16 @@
           </p>
         </div>
 
-        <div class="tabs reveal" role="tablist" aria-label="Career details">
-          <button class="tab" id="tab-experience" role="tab" aria-selected="true" aria-controls="panel-experience" data-tab="experience" type="button">Experience</button>
-          <button class="tab" id="tab-education" role="tab" aria-selected="false" aria-controls="panel-education" data-tab="education" tabindex="-1" type="button">Education</button>
-          <button class="tab" id="tab-volunteer" role="tab" aria-selected="false" aria-controls="panel-volunteer" data-tab="volunteer" tabindex="-1" type="button">Volunteering</button>
+        <div class="tabs-row">
+          <div class="tabs reveal" role="tablist" aria-label="Career details">
+            <button class="tab" id="tab-experience" role="tab" aria-selected="true" aria-controls="panel-experience" data-tab="experience" type="button">Experience</button>
+            <button class="tab" id="tab-education" role="tab" aria-selected="false" aria-controls="panel-education" data-tab="education" tabindex="-1" type="button">Education</button>
+            <button class="tab" id="tab-volunteer" role="tab" aria-selected="false" aria-controls="panel-volunteer" data-tab="volunteer" tabindex="-1" type="button">Volunteering</button>
+          </div>
+          <p class="scroll-hint reveal" data-delay="1" aria-hidden="true">
+            Scroll the list for all roles
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg>
+          </p>
         </div>
 
         <!-- Experience panel -->
@@ -703,26 +709,25 @@
       </div>
     </section>
 
-    <!-- Giant marquee -->
-    <div class="marquee-big" aria-hidden="true">
-      <div class="marquee-big-track">
-        <div class="marquee-big-group">
-          <span>open to collaborate</span>
-          <span class="outline">say hello</span>
-          <span>build something great</span>
-          <span class="outline">prakash</span>
-        </div>
-        <div class="marquee-big-group">
-          <span>open to collaborate</span>
-          <span class="outline">say hello</span>
-          <span>build something great</span>
-          <span class="outline">prakash</span>
-        </div>
-      </div>
-    </div>
-
     <!-- Contact CTA -->
     <section class="cta-wrap" id="contact">
+      <div class="marquee-big" aria-hidden="true">
+        <div class="marquee-big-track">
+          <div class="marquee-big-group">
+            <span>open to collaborate</span>
+            <span class="outline">say hello</span>
+            <span>build something great</span>
+            <span class="outline">prakash</span>
+          </div>
+          <div class="marquee-big-group">
+            <span>open to collaborate</span>
+            <span class="outline">say hello</span>
+            <span>build something great</span>
+            <span class="outline">prakash</span>
+          </div>
+        </div>
+      </div>
+
       <div class="container">
         <div class="cta reveal">
           <span class="eyebrow">say hello</span>

@@ -8,13 +8,30 @@
 
   if (!filterButtons.length || !cards.length) return;
 
+  var filterToken = 0;
+
   var applyFilter = function (filter) {
     var visible = 0;
+    var visibleCards = [];
+    var token = ++filterToken;
 
     cards.forEach(function (card) {
       var show = filter === "all" || card.getAttribute("data-category") === filter;
       card.hidden = !show;
-      if (show) visible += 1;
+      card.classList.remove("is-entering");
+      if (show) {
+        visible += 1;
+        visibleCards.push(card);
+        card.classList.add("is-visible");
+      }
+    });
+
+    requestAnimationFrame(function () {
+      if (token !== filterToken) return;
+      visibleCards.forEach(function (card, index) {
+        card.style.setProperty("--enter-i", String(Math.min(index, 8)));
+        card.classList.add("is-entering");
+      });
     });
 
     filterButtons.forEach(function (btn) {
