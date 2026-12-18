@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Prakash — Principal Software Engineer &amp; Artist</title>
-  <meta name="description" content="Prakash is a Principal Software Engineer at UKG, based in Noida, India, with 10+ years of experience building scalable software alongside a lifelong passion for sketching and painting.">
+  <meta name="description" content="Prakash is a Principal Software Engineer at UKG, based in Noida, India, with 10+ years of experience building distributed systems, event-driven platforms and GenAI applications alongside a lifelong passion for sketching and painting.">
   <meta name="author" content="Prakash">
   <meta name="theme-color" content="#5b62d6">
   <link rel="canonical" href="https://www.prakashrabidas.in/">
@@ -12,13 +12,13 @@
   <!-- Open Graph / social -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Prakash — Principal Software Engineer &amp; Artist">
-  <meta property="og:description" content="10+ years of engineering experience across UKG, Thales, Oracle, Guavus, Delhivery and CallHealth. Explore my work, experience and art gallery.">
+  <meta property="og:description" content="10+ years of engineering experience across UKG, Thales, Oracle, Guavus, Delhivery and CallHealth — distributed systems, event-driven architecture and GenAI. Explore my work, experience, writing and art gallery.">
   <meta property="og:url" content="https://www.prakashrabidas.in/">
   <meta property="og:image" content="https://www.prakashrabidas.in/images/about.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@Rabidas_Prakash">
   <meta name="twitter:title" content="Prakash — Principal Software Engineer &amp; Artist">
-  <meta name="twitter:description" content="Principal software engineer at UKG, builder and artist based in Noida, India.">
+  <meta name="twitter:description" content="Principal software engineer at UKG working on distributed systems, event-driven platforms and GenAI — builder, writer and artist based in Noida, India.">
   <meta name="twitter:image" content="https://www.prakashrabidas.in/images/about.jpg">
 
   <link rel="apple-touch-icon" sizes="180x180" href="images/favicon_io/apple-touch-icon.png">
@@ -30,6 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/blogs.css">
   <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');(function(){try{var t=localStorage.getItem('pr-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
   <script type="application/ld+json">
   {
@@ -63,12 +64,13 @@
       "addressRegion": "Uttar Pradesh",
       "addressCountry": "IN"
     },
-    "knowsAbout": ["Python", "Java", "C++", "PHP", "Angular", "AWS", "Distributed Systems", "Full-Stack Development", "Sketching", "Painting"],
+    "knowsAbout": ["Python", "Java", "Golang", "C++", "PHP", "Angular", "AWS", "GCP", "Distributed Systems", "Event-Driven Architecture", "Apache Kafka", "Microservices", "Generative AI", "LLM Applications", "RAG", "LangChain", "LangGraph", "AI Agents", "Model Context Protocol", "Full-Stack Development", "Sketching", "Painting", "Writing"],
     "sameAs": [
       "https://twitter.com/Rabidas_Prakash",
       "https://www.instagram.com/__prakash_r__/",
       "https://www.facebook.com/light144/",
-      "https://www.linkedin.com/in/prakash144/"
+      "https://www.linkedin.com/in/prkash/",
+      "https://github.com/prakash144/"
     ]
   }
   </script>
@@ -103,7 +105,8 @@
           <li><a href="#services">What I do</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#gallery">Art gallery</a></li>
-          <li><a href="#faq">FAQ</a></li>
+          <li><a href="blogs/index.html">Blogs</a></li>
+          <li class="nav-faq"><a href="#faq">FAQ</a></li>
           <li><a href="resume/index.html">Resume</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -150,7 +153,7 @@
 
           <div class="hero-side-copy reveal" data-delay="2">
             <p class="hero-copy">
-              I build reliable, scalable software and thoughtful digital experiences — with a painter's eye for detail.
+              I build reliable distributed systems and AI-assisted products — with a painter's eye for detail.
             </p>
             <p class="hero-badge"><span class="dot" aria-hidden="true"></span> Principal Software Engineer at UKG</p>
           </div>
@@ -171,10 +174,10 @@
       <div class="container">
         <div class="section-head reveal">
           <span class="eyebrow">what I can do for you</span>
-          <h2 class="section-title">Engineering with <em>craft</em> and clarity.</h2>
+          <h2 class="section-title">Engineering intelligent systems with <em>craft</em> and clarity.</h2>
           <p class="section-copy">
-            As a software engineer, I care about the whole picture — clean architecture, smooth user experience and
-            solutions that hold up in the real world.
+            I design distributed, event-driven systems and bring GenAI, LLM and agentic workflows into production —
+            with the same care for reliability, observability and user experience.
           </p>
         </div>
 
@@ -182,32 +185,32 @@
           <article class="service-card reveal" data-tilt>
             <div class="service-top">
               <span class="service-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="m9 10 2 2 4-4"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M5.6 5.6l2.1 2.1M3 12h3M5.6 18.4l2.1-2.1M12 21v-3M18.4 18.4l-2.1-2.1M21 12h-3M18.4 5.6l-2.1 2.1"/><circle cx="12" cy="12" r="3.5"/></svg>
               </span>
               <span class="service-num">01</span>
             </div>
-            <h3>Backend Engineering</h3>
+            <h3>AI &amp; Agentic Engineering</h3>
             <ul class="service-list">
-              <li>Scalable services in Python, Java and C++</li>
-              <li>API design and distributed systems</li>
-              <li>Data pipelines and reliability</li>
-              <li>Performance tuning and observability</li>
+              <li>GenAI and LLM applications in production</li>
+              <li>RAG, LangChain and LangGraph workflows</li>
+              <li>AI agents, MCP tools and automation</li>
+              <li>Claude Code, Codex and OpenCode workflows</li>
             </ul>
           </article>
 
           <article class="service-card reveal" data-delay="1" data-tilt>
             <div class="service-top">
               <span class="service-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="6" rx="2"/><rect x="4" y="14" width="16" height="6" rx="2"/><path d="M8 7h.01M8 17h.01M12 7h4M12 17h4"/></svg>
               </span>
               <span class="service-num">02</span>
             </div>
-            <h3>Full-Stack Development</h3>
+            <h3>Backend &amp; Distributed Systems</h3>
             <ul class="service-list">
-              <li>End-to-end web application delivery</li>
-              <li>Angular frontends and PHP backends</li>
-              <li>Responsive, accessible interfaces</li>
-              <li>Database design and integration</li>
+              <li>Java, Python and Golang services</li>
+              <li>Event-driven architecture with Kafka</li>
+              <li>REST and gRPC APIs at scale</li>
+              <li>Multi-tenant systems and high availability</li>
             </ul>
           </article>
 
@@ -218,31 +221,42 @@
               </span>
               <span class="service-num">03</span>
             </div>
-            <h3>Cloud &amp; Platforms</h3>
+            <h3>Cloud, Platform &amp; Reliability</h3>
             <ul class="service-list">
-              <li>Design and deployment on AWS</li>
-              <li>CI/CD, automation and tooling</li>
-              <li>System architecture and reviews</li>
-              <li>Production support and scaling</li>
+              <li>AWS, GCP and OCI platforms</li>
+              <li>Docker, Kubernetes and GitHub Actions</li>
+              <li>CI/CD, observability and automation</li>
+              <li>Production support and performance</li>
             </ul>
           </article>
 
           <article class="service-card reveal" data-delay="3" data-tilt>
             <div class="service-top">
               <span class="service-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M5.6 5.6l2.1 2.1M3 12h3M5.6 18.4l2.1-2.1M12 21v-3M18.4 18.4l-2.1-2.1M21 12h-3M18.4 5.6l-2.1 2.1"/><circle cx="12" cy="12" r="3.5"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg>
               </span>
               <span class="service-num">04</span>
             </div>
-            <h3>Collaboration &amp; Mentoring</h3>
+            <h3>Full-Stack &amp; Leadership</h3>
             <ul class="service-list">
-              <li>Cross-functional team collaboration</li>
-              <li>Code reviews and engineering standards</li>
-              <li>Early-stage product building</li>
-              <li>Community and volunteer initiatives</li>
+              <li>Angular, TypeScript and Node.js delivery</li>
+              <li>Accessible, responsive interfaces</li>
+              <li>System design, reviews and mentoring</li>
+              <li>Cross-functional product delivery</li>
             </ul>
           </article>
         </div>
+
+        <p class="ai-toolkit reveal" data-delay="3">
+          <span>AI engineering toolkit</span>
+          <strong>Claude Code</strong>
+          <strong>Codex</strong>
+          <strong>OpenCode</strong>
+          <strong>MCP</strong>
+          <strong>LangChain</strong>
+          <strong>LangGraph</strong>
+          <strong>RAG</strong>
+        </p>
       </div>
     </section>
 
@@ -262,14 +276,14 @@
             <span class="eyebrow">About me</span>
             <h2 class="section-title">Hi, I'm Prakash — engineer, builder and <em>artist</em>.</h2>
             <p class="section-copy">
-              Experienced Software Developer with a demonstrated history of working in the IT industry. Skilled in
-              Python, Java, C++, PHP, Angular and AWS services, and a strong engineering professional with a
-              Bachelor of Technology from NIT Durgapur and a Master of Arts in Political Science from IGNOU.
+              I design and build distributed systems, event-driven platforms and GenAI applications. Over 10+ years
+              I've worked across product companies and early-stage startups — from payment security infrastructure at
+              Thales and cloud platforms at Oracle to Kafka-based eventing and AI-assisted engineering at UKG.
             </p>
             <p class="section-copy">
-              I'm currently a Principal Software Engineer at UKG. Over the years I've also contributed to teams at Thales,
-              Guavus, Oracle, Delhivery and CallHealth, co-founded two startups, and volunteered with the United Nations
-              Volunteers and Bhumi. Outside of work, I sketch and paint.
+              I hold a B.Tech in Information Technology from NIT Durgapur and an M.A. in Political Science from IGNOU.
+              I've also co-founded two startups and volunteered with the United Nations Volunteers and Bhumi. Outside
+              of work I paint, read, and write about technology, culture and spirituality.
             </p>
 
             <ul class="about-info">
@@ -277,13 +291,13 @@
               <li><strong>Based in</strong>Noida, Uttar Pradesh, India</li>
               <li><strong>Current role</strong>Principal Software Engineer at UKG</li>
               <li><strong>Education</strong>B.Tech, NIT Durgapur · M.A. Political Science, IGNOU</li>
+              <li><strong>Beyond code</strong>Spirituality · Reading · Writing</li>
               <li><strong>Email</strong><a href="mailto:prakash.rabidas2@gmail.com">prakash.rabidas2@gmail.com</a></li>
-              <li><strong>Volunteering</strong><a href="https://www.unv.org/" target="_blank" rel="noopener">United Nations Volunteers</a> · <a href="https://www.bhumi.ngo/" target="_blank" rel="noopener">Bhumi NGO</a></li>
             </ul>
 
             <div class="about-actions">
               <a href="#contact" class="btn btn--primary">Let's work together</a>
-              <a href="https://www.linkedin.com/in/prakash144/" class="btn btn--ghost" target="_blank" rel="noopener">Connect on LinkedIn</a>
+              <a href="https://www.linkedin.com/in/prkash/" class="btn btn--ghost" target="_blank" rel="noopener">Connect on LinkedIn</a>
             </div>
 
             <div class="stats-grid">
@@ -342,14 +356,18 @@
                 <h3 class="timeline-role">Principal Software Engineer</h3>
                 <a class="timeline-org" href="https://www.ukg.com/" target="_blank" rel="noopener">UKG · Full-time</a>
                 <ul class="timeline-points">
-                  <li>Actively contributing to machine learning initiatives that drive intelligent, people-centric experiences across UKG's global platforms.</li>
-                  <li>Part of the Data Engineering team at UKG, developing scalable data solutions for analytics, migration, and AI/ML-powered insights.</li>
+                  <li>Lead backend engineering for the Messaging &amp; Eventing team, designing scalable event-driven services for reliable enterprise communication across distributed systems.</li>
+                  <li>Design and develop Kafka-based eventing solutions, and built a multi-tenant KPI microservice serving 500+ enterprise tenants with strict tenant isolation.</li>
+                  <li>Built MCP-based automation for cross-datacenter Kafka topic replication, reducing manual operational effort and improving deployment consistency.</li>
+                  <li>Drive adoption of AI-assisted engineering with Claude Code, and enhance CI/CD reliability using GitHub Actions, Docker and Kubernetes.</li>
                 </ul>
                 <ul class="timeline-tags" aria-label="Skills">
-                  <li>AI/ML</li>
-                  <li>Large Language Models (LLM)</li>
-                  <li>Data Engineering</li>
-                  <li>Machine Learning</li>
+                  <li>Java</li>
+                  <li>Golang</li>
+                  <li>Apache Kafka</li>
+                  <li>GenAI</li>
+                  <li>MCP</li>
+                  <li>Kubernetes</li>
                 </ul>
               </div>
               <span class="timeline-date">Oct 2025 – Present</span>
@@ -627,6 +645,82 @@
       </div>
     </section>
 
+    <!-- Writing -->
+    <section class="section" id="writing">
+      <div class="container">
+        <div class="writing-head">
+          <div class="section-head">
+            <span class="eyebrow">notes &amp; ideas</span>
+            <h2 class="section-title">Latest <em>writing</em>.</h2>
+            <p class="section-copy">
+              Essays on engineering craft, agentic AI, culture, spirituality and building technology from India for
+              the world.
+            </p>
+          </div>
+          <a href="blogs/index.html" class="btn btn--ghost">
+            Read all essays
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+        </div>
+
+        <div class="home-writing-grid">
+          <article class="post-card reveal">
+            <a class="post-card-link" href="blogs/agentic-ai-engineering-workflow/index.html">
+              <div class="post-cover" data-cat="technology">
+                <div class="post-cover-top"><span>Technology</span><span>Dec 12, 2026</span></div>
+                <span class="post-cover-num">01</span>
+                <span class="post-cover-mark">Draft · Notes</span>
+              </div>
+              <div class="post-card-body">
+                <div class="post-meta"><span>Technology</span><span class="dot" aria-hidden="true"></span><span>7 min read</span><span class="draft-badge">Draft</span></div>
+                <h3 class="post-card-title">Agentic AI in the Engineering Workflow</h3>
+                <p class="post-card-excerpt">How I use Claude Code, Codex and OpenCode day to day — and the guardrails that keep the output trustworthy.</p>
+                <div class="post-card-foot">
+                  <span class="post-read">Read essay <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="post-card reveal" data-delay="1">
+            <a class="post-card-link" href="blogs/what-silence-teaches-about-building-software/index.html">
+              <div class="post-cover" data-cat="culture-spirituality">
+                <div class="post-cover-top"><span>Culture &amp; Spirituality</span><span>Dec 5, 2026</span></div>
+                <span class="post-cover-num">02</span>
+                <span class="post-cover-mark">Draft · Notes</span>
+              </div>
+              <div class="post-card-body">
+                <div class="post-meta"><span>Culture &amp; Spirituality</span><span class="dot" aria-hidden="true"></span><span>4 min read</span><span class="draft-badge">Draft</span></div>
+                <h3 class="post-card-title">What Silence Teaches About Building Software</h3>
+                <p class="post-card-excerpt">Silence is not the absence of work. It is where noticing begins, and where better decisions are made before a single line of code is written.</p>
+                <div class="post-card-foot">
+                  <span class="post-read">Read essay <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="post-card reveal" data-delay="2">
+            <a class="post-card-link" href="blogs/building-software-for-india-at-scale/index.html">
+              <div class="post-cover" data-cat="india-world">
+                <div class="post-cover-top"><span>India &amp; World</span><span>Nov 29, 2026</span></div>
+                <span class="post-cover-num">03</span>
+                <span class="post-cover-mark">Draft · Notes</span>
+              </div>
+              <div class="post-card-body">
+                <div class="post-meta"><span>India &amp; World</span><span class="dot" aria-hidden="true"></span><span>5 min read</span><span class="draft-badge">Draft</span></div>
+                <h3 class="post-card-title">Building Software for India at Scale</h3>
+                <p class="post-card-excerpt">Building for India means designing for variety — languages, devices, networks and trust — not just for the number of users.</p>
+                <div class="post-card-foot">
+                  <span class="post-read">Read essay <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                </div>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- FAQ -->
     <section class="section" id="faq">
       <div class="container">
@@ -645,9 +739,9 @@
               <span class="faq-icon" aria-hidden="true"></span>
             </summary>
             <p class="faq-answer">
-              I'm a Principal Software Engineer with 10+ years of experience building backend systems, full-stack web
-              applications and cloud platforms. I've worked with product companies and early-stage startups, and I
-              enjoy turning complex problems into simple, reliable solutions.
+              I'm a Principal Software Engineer with 10+ years of experience building distributed systems, backend
+              services, cloud platforms and GenAI applications. I've worked with product companies and early-stage
+              startups, and I enjoy turning complex problems into simple, reliable solutions.
             </p>
           </details>
 
@@ -657,8 +751,9 @@
               <span class="faq-icon" aria-hidden="true"></span>
             </summary>
             <p class="faq-answer">
-              My core toolkit includes Python, Java, C++, PHP, Angular and AWS services, along with relational and
-              NoSQL databases, API design and modern engineering tooling.
+              My core toolkit includes Java, Python and Golang, event-driven architecture with Apache Kafka,
+              microservices and distributed systems, REST and gRPC APIs, AWS, GCP and OCI, Kubernetes and CI/CD.
+              On the AI side I work with LLM applications, RAG, LangChain, LangGraph, AI agents and MCP.
             </p>
           </details>
 
@@ -701,8 +796,9 @@
               <span class="faq-icon" aria-hidden="true"></span>
             </summary>
             <p class="faq-answer">
-              I volunteer with the United Nations Volunteers and Bhumi, an independent youth volunteer
-              non-profit in India, and I co-founded two startups — MABStudy and Midnight Roast.
+              I volunteer with the United Nations Volunteers and Bhumi, an independent youth volunteer non-profit in
+              India, and I co-founded two startups — MABStudy and Midnight Roast. I also spend time on spirituality,
+              reading and writing.
             </p>
           </details>
         </div>
@@ -741,7 +837,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
               Email me
             </a>
-            <a href="https://www.linkedin.com/in/prakash144/" class="btn btn--outline-light" target="_blank" rel="noopener">Connect on LinkedIn</a>
+            <a href="https://www.linkedin.com/in/prkash/" class="btn btn--outline-light" target="_blank" rel="noopener">Connect on LinkedIn</a>
           </div>
         </div>
       </div>
@@ -761,6 +857,7 @@
         <li><a href="#services">What I do</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="gallery/index.html">Art gallery</a></li>
+        <li><a href="blogs/index.html">Blogs</a></li>
         <li><a href="resume/index.html">Resume</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -775,7 +872,7 @@
         <a href="https://www.facebook.com/light144/" target="_blank" rel="noopener" aria-label="Facebook">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.5l.5-3H13v-2c0-.6.4-1 1-1Z"/></svg>
         </a>
-        <a href="https://www.linkedin.com/in/prakash144/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <a href="https://www.linkedin.com/in/prkash/" target="_blank" rel="noopener" aria-label="LinkedIn">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H4V20h2.94V8.5ZM5.47 4a1.72 1.72 0 1 0 0 3.44 1.72 1.72 0 0 0 0-3.44ZM20 13.4c0-3.1-1.66-4.54-3.87-4.54-1.79 0-2.6.98-3.05 1.67V8.5H10.2c.04.85 0 11.5 0 11.5h2.88v-6.42c0-.34.03-.68.13-.92.27-.68.9-1.38 1.94-1.38 1.37 0 1.92 1.04 1.92 2.57V20H20v-6.6Z"/></svg>
         </a>
         <a href="https://github.com/prakash144/" target="_blank" rel="noopener" aria-label="GitHub">

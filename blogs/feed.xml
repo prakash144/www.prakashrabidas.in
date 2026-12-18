@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Prakash — Notes &amp; Ideas</title>
+    <link>https://www.prakashrabidas.in/blogs/index.html</link>
+    <atom:link href="https://www.prakashrabidas.in/blogs/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Essays by Prakash on engineering craft, agentic AI, distributed systems, culture and spirituality, and India's place in global technology.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 12 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Agentic AI in the Engineering Workflow: Claude Code, Codex and OpenCode</title>
+      <link>https://www.prakashrabidas.in/blogs/agentic-ai-engineering-workflow/index.html</link>
+      <guid isPermaLink="true">https://www.prakashrabidas.in/blogs/agentic-ai-engineering-workflow/index.html</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 GMT</pubDate>
+      <category>Technology</category>
+      <description>Agentic coding tools are not autocomplete with a better vocabulary. They are a new way of delegating work — and they pay off when the workflow around them is engineered as carefully as the code they write.</description>
+    </item>
+    <item>
+      <title>What Silence Teaches About Building Software</title>
+      <link>https://www.prakashrabidas.in/blogs/what-silence-teaches-about-building-software/index.html</link>
+      <guid isPermaLink="true">https://www.prakashrabidas.in/blogs/what-silence-teaches-about-building-software/index.html</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
+      <category>Culture &amp; Spirituality</category>
+      <description>Silence is not the absence of work. In engineering — and in life — it is where noticing begins, and where better decisions are made before a single line of code is written.</description>
+    </item>
+    <item>
+      <title>Building Software for India at Scale</title>
+      <link>https://www.prakashrabidas.in/blogs/building-software-for-india-at-scale/index.html</link>
+      <guid isPermaLink="true">https://www.prakashrabidas.in/blogs/building-software-for-india-at-scale/index.html</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 GMT</pubDate>
+      <category>India &amp; World</category>
+      <description>Building for India means designing for variety — languages, devices, networks and trust — not just for the number of users. The constraints are the product brief.</description>
+    </item>
+    <item>
+      <title>Designing Event-Driven Systems That Stay Observable</title>
+      <link>https://www.prakashrabidas.in/blogs/designing-event-driven-systems-that-stay-observable/index.html</link>
+      <guid isPermaLink="true">https://www.prakashrabidas.in/blogs/designing-event-driven-systems-that-stay-observable/index.html</guid>
+      <pubDate>Tue, 24 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Technology</category>
+      <description>An event-driven system is only as good as your ability to answer one question at 3 a.m.: where did this event go? Observability is a design decision, not a dashboard you add later.</description>
+    </item>
+    <item>
+      <title>Reading as Deep Work</title>
+      <link>https://www.prakashrabidas.in/blogs/reading-as-deep-work/index.html</link>
+      <guid isPermaLink="true">https://www.prakashrabidas.in/blogs/reading-as-deep-work/index.html</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Culture &amp; Spirituality</category>
+      <description>Reading is the oldest form of deliberate practice I know. In an age of infinite feeds, choosing a book is choosing how to think — and what to pay attention to.</description>
+    </item>
+    <item>
+      <title>Multi-Tenant APIs Without Cross-Tenant Leaks</title>
+      <link>https://www.prakashrabidas.in/blogs/multi-tenant-apis-without-cross-tenant-leaks/index.html</link>
+      <guid isPermaLink="true">https://www.prakashrabidas.in/blogs/multi-tenant-apis-without-cross-tenant-leaks/index.html</guid>
+      <pubDate>Sun, 08 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Technology</category>
+      <description>Tenant isolation is not a filter you add at the end. It is a property you design, test and monitor from the first endpoint — because one leaked row can undo years of trust.</description>
+    </item>
+    <item>
+      <title>What Global Teams Can Learn from Indian Engineering</title>
+      <link>https://www.prakashrabidas.in/blogs/what-global-teams-can-learn-from-indian-engineering/index.html</link>
+      <guid isPermaLink="true">https://www.prakashrabidas.in/blogs/what-global-teams-can-learn-from-indian-engineering/index.html</guid>
+      <pubDate>Fri, 30 Oct 2026 09:00:00 GMT</pubDate>
+      <category>India &amp; World</category>
+      <description>Indian engineering teams have spent decades building reliable systems under constraints. Those habits — frugality, distributed collaboration and mentoring — are becoming a competitive advantage everywhere.</description>
+    </item>
+    <item>
+      <title>RAG in Production: Retrieval Quality Is the Product</title>
+      <link>https://www.prakashrabidas.in/blogs/rag-in-production-retrieval-quality/index.html</link>
+      <guid isPermaLink="true">https://www.prakashrabidas.in/blogs/rag-in-production-retrieval-quality/index.html</guid>
+      <pubDate>Wed, 21 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Technology</category>
+      <description>A RAG system is only as good as what it retrieves. The model is the easy part; retrieval quality, permissions and evaluation are what make it usable in production.</description>
+    </item>
+  </channel>
+</rss>

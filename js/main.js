@@ -186,7 +186,7 @@
   /* Split-word headings ---------------------------------------------------- */
   var splitHeadings = Array.prototype.slice.call(
     document.querySelectorAll(
-      ".section-title, .cta-title, .gallery-title, .resume-title, .not-found-title, .not-found-code"
+      ".section-title, .cta-title, .gallery-title, .resume-title, .not-found-title, .not-found-code, .blog-title, .category-title, .post-title"
     )
   );
 
