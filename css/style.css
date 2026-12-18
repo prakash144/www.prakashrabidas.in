@@ -2111,109 +2111,79 @@ html.is-loading body {
   transform-origin: left center;
 }
 
-/* Custom glass cursor */
-.cursor-lens {
+/* Custom cursor */
+.cursor-dot,
+.cursor-ring {
   position: fixed;
   top: 0;
   left: 0;
   z-index: 1000;
-  display: grid;
-  place-items: center;
-  width: 72px;
-  height: 72px;
-  margin: -36px 0 0 -36px;
   pointer-events: none;
   opacity: 0;
   transition: opacity 0.2s ease;
 }
 
-body.has-custom-cursor .cursor-lens {
-  opacity: 1;
-}
-
-body.cursor-hidden .cursor-lens,
-body.has-custom-cursor .cursor-lens.is-text {
-  opacity: 0;
-}
-
-.cursor-lens-bg {
-  position: absolute;
-  inset: 0;
+.cursor-dot {
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.65);
-  background: rgba(255, 255, 255, 0.24);
-  -webkit-backdrop-filter: blur(6px) saturate(140%);
-  backdrop-filter: blur(6px) saturate(140%);
-  box-shadow: 0 4px 18px rgba(20, 22, 40, 0.16),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.12);
-  transform: scale(0.25);
-  transition: transform 0.38s var(--ease), background-color 0.3s ease,
-    border-color 0.3s ease;
+  background: var(--accent);
 }
 
-.cursor-lens.is-hover .cursor-lens-bg {
-  transform: scale(0.62);
-  border-color: rgba(255, 255, 255, 0.85);
+.cursor-ring {
+  width: 40px;
+  height: 40px;
+  margin: -20px 0 0 -20px;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid rgba(91, 98, 214, 0.65);
+  border-radius: 50%;
+  transition: opacity 0.2s ease, width 0.28s var(--ease),
+    height 0.28s var(--ease), margin 0.28s var(--ease),
+    background-color 0.28s ease, border-color 0.28s ease;
 }
 
-.cursor-lens.is-down .cursor-lens-bg {
-  transform: scale(0.2);
-}
-
-.cursor-lens.is-view .cursor-lens-bg {
-  transform: scale(1);
-  background: rgba(255, 255, 255, 0.86);
-  border-color: rgba(255, 255, 255, 0.95);
-}
-
-.cursor-lens.is-view.is-down .cursor-lens-bg {
-  transform: scale(0.9);
-}
-
-.cursor-lens-content {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 3px;
-  color: #2a2c3a;
-  opacity: 0;
-  transform: scale(0.8);
-  transition: opacity 0.22s ease, transform 0.3s var(--ease);
-}
-
-.cursor-lens.is-view .cursor-lens-content {
-  opacity: 1;
-  transform: none;
-}
-
-.cursor-lens-content svg {
-  width: 17px;
-  height: 17px;
-}
-
-.cursor-lens-label {
-  font-size: 0.54rem;
+.cursor-ring span {
+  font-size: 0;
   font-weight: 700;
   letter-spacing: 0.12em;
-  line-height: 1;
   text-transform: uppercase;
+  color: #fff;
+  line-height: 1;
+  opacity: 0;
+  transition: opacity 0.2s ease;
 }
 
-html[data-theme="dark"] .cursor-lens-bg {
-  border-color: rgba(255, 255, 255, 0.35);
-  background: rgba(255, 255, 255, 0.1);
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+body.has-custom-cursor .cursor-dot,
+body.has-custom-cursor .cursor-ring {
+  opacity: 1;
 }
 
-html[data-theme="dark"] .cursor-lens.is-hover .cursor-lens-bg {
-  border-color: rgba(255, 255, 255, 0.55);
+body.cursor-hidden .cursor-dot,
+body.cursor-hidden .cursor-ring {
+  opacity: 0;
 }
 
-html[data-theme="dark"] .cursor-lens.is-view .cursor-lens-bg {
-  background: rgba(255, 255, 255, 0.88);
-  border-color: #fff;
+.cursor-ring.is-hover {
+  width: 64px;
+  height: 64px;
+  margin: -32px 0 0 -32px;
+  background: rgba(91, 98, 214, 0.1);
+  border-color: var(--accent);
+}
+
+.cursor-ring.is-view {
+  width: 80px;
+  height: 80px;
+  margin: -40px 0 0 -40px;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.cursor-ring.is-view span {
+  font-size: 0.64rem;
+  opacity: 1;
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -2221,20 +2191,8 @@ html[data-theme="dark"] .cursor-lens.is-view .cursor-lens-bg {
   body.has-custom-cursor a,
   body.has-custom-cursor button,
   body.has-custom-cursor summary,
-  body.has-custom-cursor .gallery-card,
-  body.has-custom-cursor .post-card {
+  body.has-custom-cursor .gallery-card {
     cursor: none;
-  }
-
-  body.has-custom-cursor input,
-  body.has-custom-cursor textarea {
-    cursor: text;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .cursor-lens {
-    display: none;
   }
 }
 

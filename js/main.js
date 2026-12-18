@@ -552,28 +552,23 @@
     });
   }
 
-  /* Custom glass cursor ---------------------------------------------------- */
+  /* Custom magnetic cursor ------------------------------------------------- */
   if (finePointer && !prefersReducedMotion) {
-    var cursorLens = document.createElement("div");
-    var cursorBg = document.createElement("span");
-    var cursorContent = document.createElement("span");
+    var cursorDot = document.createElement("div");
+    var cursorRing = document.createElement("div");
     var cursorLabel = document.createElement("span");
-    cursorLens.className = "cursor-lens";
-    cursorLens.setAttribute("aria-hidden", "true");
-    cursorBg.className = "cursor-lens-bg";
-    cursorContent.className = "cursor-lens-content";
-    cursorContent.innerHTML =
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>';
-    cursorLabel.className = "cursor-lens-label";
-    cursorContent.appendChild(cursorLabel);
-    cursorLens.appendChild(cursorBg);
-    cursorLens.appendChild(cursorContent);
-    body.appendChild(cursorLens);
+    cursorDot.className = "cursor-dot";
+    cursorRing.className = "cursor-ring";
+    cursorRing.setAttribute("aria-hidden", "true");
+    cursorDot.setAttribute("aria-hidden", "true");
+    cursorRing.appendChild(cursorLabel);
+    body.appendChild(cursorDot);
+    body.appendChild(cursorRing);
 
     var pointerX = window.innerWidth / 2;
     var pointerY = window.innerHeight / 2;
-    var lensX = pointerX;
-    var lensY = pointerY;
+    var ringX = pointerX;
+    var ringY = pointerY;
     var cursorStarted = false;
     var cursorRaf = null;
 
@@ -583,13 +578,12 @@
         if (event.pointerType && event.pointerType !== "mouse") return;
         pointerX = event.clientX;
         pointerY = event.clientY;
+        cursorDot.style.transform = "translate3d(" + pointerX + "px," + pointerY + "px,0)";
 
         if (!cursorStarted) {
           cursorStarted = true;
-          lensX = pointerX;
-          lensY = pointerY;
-          cursorLens.style.transform =
-            "translate3d(" + pointerX + "px," + pointerY + "px,0)";
+          ringX = pointerX;
+          ringY = pointerY;
           body.classList.add("has-custom-cursor");
           body.classList.remove("cursor-hidden");
         }
@@ -598,23 +592,6 @@
       },
       { passive: true }
     );
-
-    document.addEventListener("pointerdown", function (event) {
-      if (event.pointerType && event.pointerType !== "mouse") return;
-      cursorLens.classList.add("is-down");
-    });
-
-    document.addEventListener("pointerup", function () {
-      cursorLens.classList.remove("is-down");
-    });
-
-    document.addEventListener("pointercancel", function () {
-      cursorLens.classList.remove("is-down");
-    });
-
-    window.addEventListener("blur", function () {
-      cursorLens.classList.remove("is-down");
-    });
 
     document.addEventListener("mouseleave", function () {
       body.classList.add("cursor-hidden");
@@ -625,47 +602,35 @@
     });
 
     document.addEventListener("pointerover", function (event) {
-      var raw = event.target;
-      if (!raw || !raw.closest) return;
+      var target = event.target && event.target.closest
+        ? event.target.closest("a, button, summary, .gallery-card")
+        : null;
 
-      var textTarget = raw.closest("input, textarea, [contenteditable='true']");
-      if (textTarget) {
-        cursorLens.classList.add("is-text");
-        cursorLens.classList.remove("is-hover", "is-view");
-        cursorLabel.textContent = "";
-        return;
-      }
-      cursorLens.classList.remove("is-text");
-
-      var galleryTarget = raw.closest(".gallery-card");
-      var postTarget = raw.closest(".post-card, .featured-card, .post-cover-link");
-      var interactiveTarget = raw.closest("a, button, summary");
-
-      if (!galleryTarget && !postTarget && !interactiveTarget) {
-        cursorLens.classList.remove("is-hover", "is-view");
+      if (!target) {
+        cursorRing.classList.remove("is-hover", "is-view");
         cursorLabel.textContent = "";
         return;
       }
 
-      var viewLabel = galleryTarget ? "view" : postTarget ? "read" : "";
-      cursorLens.classList.add("is-hover");
-      cursorLens.classList.toggle("is-view", Boolean(viewLabel));
-      cursorLabel.textContent = viewLabel;
+      var isView = target.classList.contains("gallery-card");
+      cursorRing.classList.add("is-hover");
+      cursorRing.classList.toggle("is-view", isView);
+      cursorLabel.textContent = isView ? "view" : "";
     });
 
     var renderCursor = function () {
-      lensX += (pointerX - lensX) * 0.18;
-      lensY += (pointerY - lensY) * 0.18;
-      cursorLens.style.transform =
-        "translate3d(" + lensX.toFixed(2) + "px," + lensY.toFixed(2) + "px,0)";
+      ringX += (pointerX - ringX) * 0.16;
+      ringY += (pointerY - ringY) * 0.16;
+      cursorRing.style.transform =
+        "translate3d(" + ringX.toFixed(2) + "px," + ringY.toFixed(2) + "px,0)";
 
-      if (Math.abs(pointerX - lensX) > 0.1 || Math.abs(pointerY - lensY) > 0.1) {
+      if (Math.abs(pointerX - ringX) > 0.1 || Math.abs(pointerY - ringY) > 0.1) {
         cursorRaf = requestAnimationFrame(renderCursor);
       } else {
-        lensX = pointerX;
-        lensY = pointerY;
-        cursorLens.style.transform =
-          "translate3d(" + lensX + "px," + lensY + "px,0)";
+        ringX = pointerX;
+        ringY = pointerY;
+        cursorRing.style.transform =
+          "translate3d(" + ringX + "px," + ringY + "px,0)";
         cursorRaf = null;
       }
     };
