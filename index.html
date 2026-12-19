@@ -15,20 +15,25 @@
   <meta property="og:description" content="10+ years of engineering experience across UKG, Thales, Oracle, Guavus, Delhivery and CallHealth — distributed systems, event-driven architecture and GenAI. Explore my work, experience, writing and art gallery.">
   <meta property="og:url" content="https://www.prakashrabidas.in/">
   <meta property="og:image" content="https://www.prakashrabidas.in/images/about.jpg">
+  <meta property="og:image:width" content="1060">
+  <meta property="og:image:height" content="1484">
+  <meta property="og:image:alt" content="Prakash standing in a bright corridor wearing an orange shirt">
+  <meta property="og:site_name" content="Prakash">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@Rabidas_Prakash">
   <meta name="twitter:title" content="Prakash — Principal Software Engineer &amp; Artist">
   <meta name="twitter:description" content="Principal software engineer at UKG working on distributed systems, event-driven platforms and GenAI — builder, writer and artist based in Noida, India.">
   <meta name="twitter:image" content="https://www.prakashrabidas.in/images/about.jpg">
+  <meta name="twitter:image:alt" content="Prakash standing in a bright corridor wearing an orange shirt">
 
   <link rel="apple-touch-icon" sizes="180x180" href="images/favicon_io/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon_io/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="images/favicon_io/favicon-16x16.png">
   <link rel="manifest" href="images/favicon_io/site.webmanifest">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/me-home.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="fonts/antonio-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/blogs.css">
   <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');(function(){try{var t=localStorage.getItem('pr-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
@@ -74,6 +79,8 @@
     ]
   }
   </script>
+  <script src="js/main.js" defer></script>
+  <script src="js/hero-particles.js" defer></script>
 </head>
 <body class="home-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -142,7 +149,10 @@
 
           <figure class="hero-portrait reveal" data-delay="1">
             <span class="hero-photo-dot" aria-hidden="true"></span>
-            <img src="images/me-home.jpeg" alt="Prakash" width="1472" height="1600" fetchpriority="high">
+            <picture>
+              <source srcset="images/me-home.webp" type="image/webp">
+              <img src="images/me-home.jpeg" alt="Prakash" width="720" height="960" fetchpriority="high">
+            </picture>
             <span class="hero-photo-badge" aria-hidden="true">
               <span class="hero-badge-item hero-badge-hand">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v5"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>
@@ -265,7 +275,11 @@
       <div class="container">
         <div class="about-grid">
           <div class="about-visual reveal">
-            <img class="about-photo" data-parallax="0.06" src="images/about.jpg" alt="Prakash standing in a bright corridor wearing an orange shirt" width="432" height="605" loading="lazy">
+            <picture>
+              <source srcset="images/about.avif" type="image/avif">
+              <source srcset="images/about.webp" type="image/webp">
+              <img class="about-photo" data-parallax="0.06" src="images/about.jpg" alt="Prakash standing in a bright corridor wearing an orange shirt" width="900" height="1260" loading="lazy" decoding="async">
+            </picture>
             <div class="about-badge">
               <strong>10+</strong>
               <span>Years of<br>experience</span>
@@ -610,32 +624,48 @@
         </div>
 
         <div class="gallery-grid">
-          <button class="gallery-card reveal" type="button" data-full="images/gallery/sktech_1.jpg" data-caption="May 26, 2016" data-title="Portrait, 2016" data-tag="Portrait">
-            <img src="images/gallery/thumbs/sktech_1.jpg" alt="Portrait artwork from 2016 by Prakash" loading="lazy" decoding="async">
+          <button class="gallery-card reveal" type="button" data-full="images/gallery/sktech_1.jpg" data-full-webp="images/gallery/sktech_1.webp" data-caption="May 26, 2016" data-title="Portrait, 2016" data-tag="Portrait">
+            <picture>
+              <source srcset="images/gallery/thumbs/sktech_1.avif" type="image/avif">
+              <source srcset="images/gallery/thumbs/sktech_1.webp" type="image/webp">
+              <img src="images/gallery/thumbs/sktech_1.jpg" alt="Portrait artwork from 2016 by Prakash" width="600" height="800" loading="lazy" decoding="async">
+            </picture>
             <span class="gallery-card-cap">
               <span class="gallery-cap-text"><strong>Portrait, 2016</strong><span class="gallery-tag">Portrait · 2016</span></span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </span>
           </button>
 
-          <button class="gallery-card reveal" data-delay="1" type="button" data-full="images/gallery/Paintings(43).jpg" data-caption="October 22, 2017" data-title="Portrait, 2017" data-tag="Portrait">
-            <img src="images/gallery/thumbs/Paintings(43).jpg" alt="Portrait painting from 2017 by Prakash" loading="lazy" decoding="async">
+          <button class="gallery-card reveal" data-delay="1" type="button" data-full="images/gallery/Paintings(43).jpg" data-full-webp="images/gallery/Paintings(43).webp" data-caption="October 22, 2017" data-title="Portrait, 2017" data-tag="Portrait">
+            <picture>
+              <source srcset="images/gallery/thumbs/Paintings(43).avif" type="image/avif">
+              <source srcset="images/gallery/thumbs/Paintings(43).webp" type="image/webp">
+              <img src="images/gallery/thumbs/Paintings(43).jpg" alt="Portrait painting from 2017 by Prakash" width="582" height="800" loading="lazy" decoding="async">
+            </picture>
             <span class="gallery-card-cap">
               <span class="gallery-cap-text"><strong>Portrait, 2017</strong><span class="gallery-tag">Portrait · 2017</span></span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </span>
           </button>
 
-          <button class="gallery-card reveal" data-delay="2" type="button" data-full="images/gallery/Paintings_2022_1.jpeg" data-caption="August 28, 2022" data-title="Portrait, 2022" data-tag="Portrait">
-            <img src="images/gallery/thumbs/Paintings_2022_1.jpeg" alt="Portrait painting from 2022 by Prakash" loading="lazy" decoding="async">
+          <button class="gallery-card reveal" data-delay="2" type="button" data-full="images/gallery/Paintings_2022_1.jpeg" data-full-webp="images/gallery/Paintings_2022_1.webp" data-caption="August 28, 2022" data-title="Portrait, 2022" data-tag="Portrait">
+            <picture>
+              <source srcset="images/gallery/thumbs/Paintings_2022_1.avif" type="image/avif">
+              <source srcset="images/gallery/thumbs/Paintings_2022_1.webp" type="image/webp">
+              <img src="images/gallery/thumbs/Paintings_2022_1.jpeg" alt="Portrait painting from 2022 by Prakash" width="574" height="800" loading="lazy" decoding="async">
+            </picture>
             <span class="gallery-card-cap">
               <span class="gallery-cap-text"><strong>Portrait, 2022</strong><span class="gallery-tag">Portrait · 2022</span></span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </span>
           </button>
 
-          <button class="gallery-card reveal" data-delay="3" type="button" data-full="images/gallery/Paintings(11).jpg" data-caption="December 15, 2007" data-title="Still life" data-tag="Still life">
-            <img src="images/gallery/thumbs/Paintings(11).jpg" alt="Still life painting from 2007 by Prakash" loading="lazy" decoding="async">
+          <button class="gallery-card reveal" data-delay="3" type="button" data-full="images/gallery/Paintings(11).jpg" data-full-webp="images/gallery/Paintings(11).webp" data-caption="December 15, 2007" data-title="Still life" data-tag="Still life">
+            <picture>
+              <source srcset="images/gallery/thumbs/Paintings(11).avif" type="image/avif">
+              <source srcset="images/gallery/thumbs/Paintings(11).webp" type="image/webp">
+              <img src="images/gallery/thumbs/Paintings(11).jpg" alt="Still life painting from 2007 by Prakash" width="800" height="674" loading="lazy" decoding="async">
+            </picture>
             <span class="gallery-card-cap">
               <span class="gallery-cap-text"><strong>Still life</strong><span class="gallery-tag">Still life · 2007</span></span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -893,7 +923,7 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
     </button>
     <figure class="lightbox-figure">
-      <img class="lightbox-img" id="lightbox-img" src="" alt="">
+      <img class="lightbox-img" id="lightbox-img" alt="">
       <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
     </figure>
     <button class="lightbox-btn lightbox-next" type="button" id="lightbox-next" aria-label="Next artwork">
@@ -901,8 +931,6 @@
     </button>
   </div>
 
-  <script src="js/main.js"></script>
-  <script src="js/hero-particles.js"></script>
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FFJ14QM7T8"></script>

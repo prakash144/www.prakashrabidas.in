@@ -14,6 +14,12 @@
   <meta property="og:description" content="A collection of original portrait, landscape, wildlife, still life, sketch and abstract artworks by Prakash.">
   <meta property="og:url" content="https://www.prakashrabidas.in/gallery/index.html">
   <meta property="og:image" content="https://www.prakashrabidas.in/images/gallery/Paintings_2022_1.jpeg">
+  <meta property="og:image:width" content="1194">
+  <meta property="og:image:height" content="1662">
+  <meta property="og:image:alt" content="Portrait painting from 2022 by Prakash">
+  <meta property="og:site_name" content="Prakash">
+  <meta name="twitter:title" content="Art Gallery — Prakash">
+  <meta name="twitter:description" content="A collection of original portrait, landscape, wildlife, still life, sketch and abstract artworks by Prakash.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@Rabidas_Prakash">
 
@@ -22,9 +28,8 @@
   <link rel="icon" type="image/png" sizes="16x16" href="../images/favicon_io/favicon-16x16.png">
   <link rel="manifest" href="../images/favicon_io/site.webmanifest">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="../fonts/antonio-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/gallery.css">
   <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');(function(){try{var t=localStorage.getItem('pr-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
@@ -43,6 +48,8 @@
     }
   }
   </script>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/gallery.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -133,10 +140,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="portrait"
           data-full="../images/gallery/Paintings_2022_1.jpeg"
+          data-full-webp="../images/gallery/Paintings_2022_1.webp"
           data-title="Portrait, 2022"
           data-caption="August 28, 2022"
           data-tag="Portrait">
-          <img src="../images/gallery/thumbs/Paintings_2022_1.jpeg" alt="Portrait painting from 2022 by Prakash" width="1194" height="1662" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings_2022_1.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings_2022_1.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings_2022_1.jpeg" alt="Portrait painting from 2022 by Prakash" width="1194" height="1662" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Portrait, 2022</strong><span class="gallery-tag">August 28, 2022</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -146,10 +158,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="portrait"
           data-full="../images/gallery/Paintings(43).jpg"
+          data-full-webp="../images/gallery/Paintings(43).webp"
           data-title="Portrait, 2017"
           data-caption="October 22, 2017"
           data-tag="Portrait">
-          <img src="../images/gallery/thumbs/Paintings(43).jpg" alt="Portrait painting from 2017 by Prakash" width="1026" height="1409" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(43).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(43).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(43).jpg" alt="Portrait painting from 2017 by Prakash" width="1026" height="1409" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Portrait, 2017</strong><span class="gallery-tag">October 22, 2017</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -159,10 +176,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="portrait"
           data-full="../images/gallery/sktech_1.jpg"
+          data-full-webp="../images/gallery/sktech_1.webp"
           data-title="Portrait, 2016"
           data-caption="May 26, 2016"
           data-tag="Portrait">
-          <img src="../images/gallery/thumbs/sktech_1.jpg" alt="Portrait artwork from 2016 by Prakash" width="720" height="960" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/sktech_1.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/sktech_1.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/sktech_1.jpg" alt="Portrait artwork from 2016 by Prakash" width="720" height="960" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Portrait, 2016</strong><span class="gallery-tag">May 26, 2016</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -172,10 +194,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="portrait"
           data-full="../images/gallery/Paintings(14).jpg"
+          data-full-webp="../images/gallery/Paintings(14).webp"
           data-title="Portrait, 2009"
           data-caption="September 17, 2009"
           data-tag="Portrait">
-          <img src="../images/gallery/thumbs/Paintings(14).jpg" alt="Portrait painting from 2009 by Prakash" width="1390" height="1757" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(14).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(14).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(14).jpg" alt="Portrait painting from 2009 by Prakash" width="1390" height="1757" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Portrait, 2009</strong><span class="gallery-tag">September 17, 2009</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -185,10 +212,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="portrait"
           data-full="../images/gallery/Paintings(3).jpg"
+          data-full-webp="../images/gallery/Paintings(3).webp"
           data-title="Portrait, 2008"
           data-caption="November 26, 2008"
           data-tag="Portrait">
-          <img src="../images/gallery/thumbs/Paintings(3).jpg" alt="Portrait painting from 2008 by Prakash" width="1394" height="1716" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(3).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(3).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(3).jpg" alt="Portrait painting from 2008 by Prakash" width="1394" height="1716" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Portrait, 2008</strong><span class="gallery-tag">November 26, 2008</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -198,10 +230,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="portrait"
           data-full="../images/gallery/Paintings(34).jpg"
+          data-full-webp="../images/gallery/Paintings(34).webp"
           data-title="Portrait study"
           data-caption="November 26, 2008"
           data-tag="Portrait">
-          <img src="../images/gallery/thumbs/Paintings(34).jpg" alt="Portrait study artwork by Prakash" width="995" height="1229" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(34).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(34).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(34).jpg" alt="Portrait study artwork by Prakash" width="995" height="1229" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Portrait study</strong><span class="gallery-tag">November 26, 2008</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -211,10 +248,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="portrait"
           data-full="../images/gallery/lady-in-black.jpg"
+          data-full-webp="../images/gallery/lady-in-black.webp"
           data-title="Lady in black"
           data-caption=""
           data-tag="Portrait">
-          <img src="../images/gallery/thumbs/lady-in-black.jpg" alt="Painting of a woman in a black hat with red lips by Prakash" width="500" height="800" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/lady-in-black.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/lady-in-black.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/lady-in-black.jpg" alt="Painting of a woman in a black hat with red lips by Prakash" width="500" height="800" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Lady in black</strong><span class="gallery-tag">Portrait</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -224,10 +266,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="portrait"
           data-full="../images/gallery/monochrome-muse.jpg"
+          data-full-webp="../images/gallery/monochrome-muse.webp"
           data-title="Monochrome muse"
           data-caption=""
           data-tag="Portrait">
-          <img src="../images/gallery/thumbs/monochrome-muse.jpg" alt="Monochrome watercolour portrait of a woman by Prakash" width="600" height="514" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/monochrome-muse.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/monochrome-muse.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/monochrome-muse.jpg" alt="Monochrome watercolour portrait of a woman by Prakash" width="600" height="514" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Monochrome muse</strong><span class="gallery-tag">Portrait</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -237,10 +284,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="portrait"
           data-full="../images/gallery/blush-portrait.jpg"
+          data-full-webp="../images/gallery/blush-portrait.webp"
           data-title="Blush portrait"
           data-caption=""
           data-tag="Portrait">
-          <img src="../images/gallery/thumbs/blush-portrait.jpg" alt="Expressive portrait painting of a woman in soft pink and gold tones by Prakash" width="600" height="750" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/blush-portrait.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/blush-portrait.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/blush-portrait.jpg" alt="Expressive portrait painting of a woman in soft pink and gold tones by Prakash" width="600" height="750" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Blush portrait</strong><span class="gallery-tag">Portrait</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -250,10 +302,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="portrait"
           data-full="../images/gallery/red-lips-study.jpg"
+          data-full-webp="../images/gallery/red-lips-study.webp"
           data-title="Red lips study"
           data-caption=""
           data-tag="Portrait">
-          <img src="../images/gallery/thumbs/red-lips-study.jpg" alt="Watercolour portrait study of a woman with red lips by Prakash" width="345" height="215" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/red-lips-study.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/red-lips-study.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/red-lips-study.jpg" alt="Watercolour portrait study of a woman with red lips by Prakash" width="345" height="215" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Red lips study</strong><span class="gallery-tag">Portrait</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -263,10 +320,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="sketch"
           data-full="../images/gallery/Paintings(40).jpg"
+          data-full-webp="../images/gallery/Paintings(40).webp"
           data-title="Pencil portrait"
           data-caption="Pencil on paper"
           data-tag="Sketch">
-          <img src="../images/gallery/thumbs/Paintings(40).jpg" alt="Pencil portrait sketch of a woman by Prakash" width="718" height="913" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(40).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(40).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(40).jpg" alt="Pencil portrait sketch of a woman by Prakash" width="718" height="913" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Pencil portrait</strong><span class="gallery-tag">Pencil on paper</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -276,10 +338,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="sketch"
           data-full="../images/gallery/divine-line-art.jpg"
+          data-full-webp="../images/gallery/divine-line-art.webp"
           data-title="Divine line art"
           data-caption=""
           data-tag="Sketch">
-          <img src="../images/gallery/thumbs/divine-line-art.jpg" alt="Line drawing of a Hindu deity in black ink by Prakash" width="1811" height="2507" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/divine-line-art.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/divine-line-art.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/divine-line-art.jpg" alt="Line drawing of a Hindu deity in black ink by Prakash" width="1811" height="2507" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Divine line art</strong><span class="gallery-tag">Sketch</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -289,10 +356,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="landscape"
           data-full="../images/gallery/Paintings(32).jpg"
+          data-full-webp="../images/gallery/Paintings(32).webp"
           data-title="Evening by the river"
           data-caption=""
           data-tag="Landscape">
-          <img src="../images/gallery/thumbs/Paintings(32).jpg" alt="Landscape painting of a boat and palm trees at sunset by Prakash" width="1875" height="1566" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(32).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(32).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(32).jpg" alt="Landscape painting of a boat and palm trees at sunset by Prakash" width="1875" height="1566" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Evening by the river</strong><span class="gallery-tag">Landscape</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -302,10 +374,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="landscape"
           data-full="../images/gallery/Paintings(6).jpg"
+          data-full-webp="../images/gallery/Paintings(6).webp"
           data-title="Boats on the river"
           data-caption=""
           data-tag="Landscape">
-          <img src="../images/gallery/thumbs/Paintings(6).jpg" alt="Landscape painting of boats on a green river by Prakash" width="1294" height="1622" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(6).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(6).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(6).jpg" alt="Landscape painting of boats on a green river by Prakash" width="1294" height="1622" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Boats on the river</strong><span class="gallery-tag">Landscape</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -315,10 +392,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="landscape"
           data-full="../images/gallery/Paintings(7).jpg"
+          data-full-webp="../images/gallery/Paintings(7).webp"
           data-title="Riverside houses"
           data-caption=""
           data-tag="Landscape">
-          <img src="../images/gallery/thumbs/Paintings(7).jpg" alt="Landscape painting of riverside houses and trees by Prakash" width="1348" height="1755" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(7).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(7).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(7).jpg" alt="Landscape painting of riverside houses and trees by Prakash" width="1348" height="1755" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Riverside houses</strong><span class="gallery-tag">Landscape</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -328,10 +410,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="landscape"
           data-full="../images/gallery/Paintings(8).jpg"
+          data-full-webp="../images/gallery/Paintings(8).webp"
           data-title="Tree by the lake"
           data-caption=""
           data-tag="Landscape">
-          <img src="../images/gallery/thumbs/Paintings(8).jpg" alt="Landscape painting of a tree by a lake by Prakash" width="1364" height="1793" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(8).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(8).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(8).jpg" alt="Landscape painting of a tree by a lake by Prakash" width="1364" height="1793" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Tree by the lake</strong><span class="gallery-tag">Landscape</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -341,10 +428,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="landscape"
           data-full="../images/gallery/Paintings(13).jpg"
+          data-full-webp="../images/gallery/Paintings(13).webp"
           data-title="Landscape, August 2009"
           data-caption="August 10, 2009"
           data-tag="Landscape">
-          <img src="../images/gallery/thumbs/Paintings(13).jpg" alt="Landscape painting from August 2009 by Prakash" width="1293" height="1607" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(13).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(13).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(13).jpg" alt="Landscape painting from August 2009 by Prakash" width="1293" height="1607" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Landscape, August 2009</strong><span class="gallery-tag">August 10, 2009</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -354,10 +446,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="landscape"
           data-full="../images/gallery/Paintings(15).jpg"
+          data-full-webp="../images/gallery/Paintings(15).webp"
           data-title="Landscape, October 2009"
           data-caption="October 12, 2009"
           data-tag="Landscape">
-          <img src="../images/gallery/thumbs/Paintings(15).jpg" alt="Landscape painting from October 2009 by Prakash" width="2294" height="1449" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(15).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(15).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(15).jpg" alt="Landscape painting from October 2009 by Prakash" width="2294" height="1449" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Landscape, October 2009</strong><span class="gallery-tag">October 12, 2009</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -367,10 +464,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="landscape"
           data-full="../images/gallery/Paintings(5).jpg"
+          data-full-webp="../images/gallery/Paintings(5).webp"
           data-title="Landscape, 2012"
           data-caption="March 05, 2012"
           data-tag="Landscape">
-          <img src="../images/gallery/thumbs/Paintings(5).jpg" alt="Landscape painting from 2012 by Prakash" width="1363" height="1829" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(5).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(5).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(5).jpg" alt="Landscape painting from 2012 by Prakash" width="1363" height="1829" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Landscape, 2012</strong><span class="gallery-tag">March 05, 2012</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -380,10 +482,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="landscape"
           data-full="../images/gallery/sunset-boat.jpg"
+          data-full-webp="../images/gallery/sunset-boat.webp"
           data-title="Sunset boat"
           data-caption=""
           data-tag="Landscape">
-          <img src="../images/gallery/thumbs/sunset-boat.jpg" alt="Colourful painting of a boat on the water at sunset by Prakash" width="600" height="488" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/sunset-boat.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/sunset-boat.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/sunset-boat.jpg" alt="Colourful painting of a boat on the water at sunset by Prakash" width="600" height="488" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Sunset boat</strong><span class="gallery-tag">Landscape</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -393,10 +500,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="landscape"
           data-full="../images/gallery/harbour-sunset.jpg"
+          data-full-webp="../images/gallery/harbour-sunset.webp"
           data-title="Harbour at sunset"
           data-caption=""
           data-tag="Landscape">
-          <img src="../images/gallery/thumbs/harbour-sunset.jpg" alt="Painting of boats and a jetty on golden water at sunset by Prakash" width="600" height="415" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/harbour-sunset.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/harbour-sunset.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/harbour-sunset.jpg" alt="Painting of boats and a jetty on golden water at sunset by Prakash" width="600" height="415" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Harbour at sunset</strong><span class="gallery-tag">Landscape</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -406,10 +518,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="still-life"
           data-full="../images/gallery/Paintings(11).jpg"
+          data-full-webp="../images/gallery/Paintings(11).webp"
           data-title="Still life"
           data-caption="December 15, 2007"
           data-tag="Still life">
-          <img src="../images/gallery/thumbs/Paintings(11).jpg" alt="Still life painting from 2007 by Prakash" width="1881" height="1586" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(11).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(11).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(11).jpg" alt="Still life painting from 2007 by Prakash" width="1881" height="1586" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Still life</strong><span class="gallery-tag">December 15, 2007</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -419,10 +536,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="wildlife"
           data-full="../images/gallery/tiger-in-the-wild.jpg"
+          data-full-webp="../images/gallery/tiger-in-the-wild.webp"
           data-title="Tiger in the wild"
           data-caption=""
           data-tag="Wildlife">
-          <img src="../images/gallery/thumbs/tiger-in-the-wild.jpg" alt="Painting of a tiger resting in a green meadow by Prakash" width="2207" height="1569" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/tiger-in-the-wild.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/tiger-in-the-wild.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/tiger-in-the-wild.jpg" alt="Painting of a tiger resting in a green meadow by Prakash" width="2207" height="1569" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Tiger in the wild</strong><span class="gallery-tag">Wildlife</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -432,10 +554,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="still-life"
           data-full="../images/gallery/sunflowers.jpg"
+          data-full-webp="../images/gallery/sunflowers.webp"
           data-title="Sunflowers"
           data-caption=""
           data-tag="Still life">
-          <img src="../images/gallery/thumbs/sunflowers.jpg" alt="Painting of bright yellow sunflowers by Prakash" width="600" height="413" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/sunflowers.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/sunflowers.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/sunflowers.jpg" alt="Painting of bright yellow sunflowers by Prakash" width="600" height="413" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Sunflowers</strong><span class="gallery-tag">Still life</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -445,10 +572,15 @@
         <button class="gallery-card reveal" type="button"
           data-category="abstract"
           data-full="../images/gallery/pen_1.jpg"
+          data-full-webp="../images/gallery/pen_1.webp"
           data-title="Abstract study"
           data-caption="August 16, 2020"
           data-tag="Abstract">
-          <img src="../images/gallery/thumbs/pen_1.jpg" alt="Abstract pen artwork from 2020 by Prakash" width="1792" height="2609" loading="lazy" decoding="async">
+          <picture>
+            <source srcset="../images/gallery/thumbs/pen_1.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/pen_1.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/pen_1.jpg" alt="Abstract pen artwork from 2020 by Prakash" width="1792" height="2609" loading="lazy" decoding="async">
+          </picture>
           <span class="gallery-card-cap">
             <span class="gallery-cap-text"><strong>Abstract study</strong><span class="gallery-tag">August 16, 2020</span></span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
@@ -526,7 +658,7 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
     </button>
     <figure class="lightbox-figure">
-      <img class="lightbox-img" id="lightbox-img" src="" alt="">
+      <img class="lightbox-img" id="lightbox-img" alt="">
       <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
     </figure>
     <button class="lightbox-btn lightbox-next" type="button" id="lightbox-next" aria-label="Next artwork">
@@ -534,8 +666,6 @@
     </button>
   </div>
 
-  <script src="../js/main.js"></script>
-  <script src="../js/gallery.js"></script>
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FFJ14QM7T8"></script>

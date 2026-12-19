@@ -14,6 +14,11 @@
   var cards = grid
     ? Array.prototype.slice.call(grid.querySelectorAll(".post-card"))
     : [];
+  var featuredSection = document.querySelector(".blog-featured");
+  var featuredCard = featuredSection
+    ? featuredSection.querySelector(".featured-card")
+    : null;
+  var totalCards = cards.length + (featuredCard ? 1 : 0);
   var searchInput = document.getElementById("blog-search");
   var countEl = document.getElementById("filter-count");
   var emptyEl = document.getElementById("blog-empty");
@@ -70,6 +75,17 @@
         }
       });
 
+      var showFeatured = false;
+      if (featuredCard) {
+        var fCat = featuredCard.getAttribute("data-category") || "";
+        var fHaystack = featuredCard.getAttribute("data-search") || "";
+        showFeatured =
+          (currentFilter === "all" || fCat === currentFilter) &&
+          (!query || fHaystack.indexOf(query) !== -1);
+        if (featuredSection) featuredSection.hidden = !showFeatured;
+        if (showFeatured) visible += 1;
+      }
+
       filterButtons.forEach(function (btn) {
         var active = btn.getAttribute("data-filter") === currentFilter;
         btn.classList.toggle("is-active", active);
@@ -77,10 +93,10 @@
       });
 
       if (countEl) {
-        if (visible === cards.length) {
+        if (visible === totalCards) {
           countEl.textContent = "Showing all " + visible + " essays";
         } else {
-          countEl.textContent = "Showing " + visible + " of " + cards.length + " essays";
+          countEl.textContent = "Showing " + visible + " of " + totalCards + " essays";
         }
       }
 
