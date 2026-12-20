@@ -1,400 +1,679 @@
-<!-- <?php
-
-function validate_url($url) {
-    $path = parse_url($url, PHP_URL_PATH);
-    $encoded_path = array_map('urlencode', explode('/', $path));
-    $url = str_replace($path, implode('/', $encoded_path), $url);
-
-    return filter_var($url, FILTER_VALIDATE_URL) ? true : false;
-}
-
-// example
-if(!validate_url("http://somedomain.com/some/path/file1.jpg")) {
-    echo "NOT A URL";
-}
-else {
-    echo "IS A URL";
-}
-
-?> -->
-
-<html lang="en-gb" class=" js flexbox canvas canvastext webgl no-touch geolocation postmessage websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths js flexbox canvas canvastext webgl no-touch geolocation postmessage websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths" style="">
-<!--<![endif]-->
-
+<!DOCTYPE html>
+<html lang="en" class="no-js">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Prakash Rabidas</title>
-	<meta name="description" content="">
-	<meta name="author" content="">
-	<!--[if lt IE 9]>
-	    <script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
-	<![endif]-->
-	<link rel="shortcut icon" href="../images/favicon_io/favicon-16x16.png" type="image/x-icon">
-	<link id="default-css" rel="stylesheet" href="style.css" type="text/css" media="all">
-	<link href="css/animations.css" rel="stylesheet" type="text/css" media="all">
-	<link id="shortcodes-css" href="css/shortcodes.css" rel="stylesheet" type="text/css" media="all">
-	<link id="skin-css" href="skins/skyblue/style.css" rel="stylesheet" media="all">
-	<link href="css/isotope.css" rel="stylesheet" type="text/css" media="all">
-	<link href="css/prettyPhoto.css" rel="stylesheet" type="text/css">
-	<link href="css/pace.css" rel="stylesheet" type="text/css">
-	<link rel="stylesheet" href="css/responsive.css" type="text/css" media="all">
-	<link id="light-dark-css" href="dark/dark.css" rel="stylesheet" media="all">
-	<link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
-	<script src="js/modernizr.js"></script>
-	<script>
-		function goToHome() {
-		  location.replace("https://www.prakashrabidas.in/")
-		}
-	</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Art Gallery — Prakash</title>
+  <meta name="description" content="Explore the art gallery of Prakash — a collection of original portrait, landscape, wildlife, still life, sketch and abstract artworks.">
+  <meta name="author" content="Prakash">
+  <meta name="theme-color" content="#5b62d6">
+  <link rel="canonical" href="https://www.prakashrabidas.in/gallery/index.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Art Gallery — Prakash">
+  <meta property="og:description" content="A collection of original portrait, landscape, wildlife, still life, sketch and abstract artworks by Prakash.">
+  <meta property="og:url" content="https://www.prakashrabidas.in/gallery/index.html">
+  <meta property="og:image" content="https://www.prakashrabidas.in/images/gallery/Paintings_2022_1.jpeg">
+  <meta property="og:image:width" content="1194">
+  <meta property="og:image:height" content="1662">
+  <meta property="og:image:alt" content="Portrait painting from 2022 by Prakash">
+  <meta property="og:site_name" content="Prakash">
+  <meta name="twitter:title" content="Art Gallery — Prakash">
+  <meta name="twitter:description" content="A collection of original portrait, landscape, wildlife, still life, sketch and abstract artworks by Prakash.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Rabidas_Prakash">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="../images/favicon_io/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../images/favicon_io/favicon-16x16.png">
+  <link rel="manifest" href="../images/favicon_io/site.webmanifest">
+
+  <link rel="preload" href="../fonts/antonio-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/gallery.css">
+  <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');(function(){try{var t=localStorage.getItem('pr-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageGallery",
+    "name": "Art Gallery — Prakash",
+    "url": "https://www.prakashrabidas.in/gallery/index.html",
+    "about": "Original artwork by Prakash",
+    "author": {
+      "@type": "Person",
+      "name": "Prakash",
+      "url": "https://www.prakashrabidas.in/"
+    }
+  }
+  </script>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/gallery.js" defer></script>
 </head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<body class="pace-done" data-new-gr-c-s-check-loaded="14.1067.0" data-gr-ext-installed="">
-	<div class="loader-wrapper" style="display: none;">
-		<div id="large-header" class="large-header">
-			<h1 class="loader-title"><span>Red</span> Art</h1> </div>
-	</div>
-	<!-- **DT Style Picker Wrapper** -->
-	<!-- **DT Style Picker Wrapper - End** -->
-	<div class="wrapper">
-		<div class="inner-wrapper">
-			<div id="header-wrapper" class="dt-sticky-menu">
-				<nav id="main-menu">
-					<div id="dt-menu-toggle" class="dt-menu-toggle"> Menu <span class="dt-menu-toggle-icon"></span> </div>
-					<ul class="menu type1">
-						<li class="menu-item-simple-parent"> <a href="../index.html#home-section">Home <span class="fa fa-user-secret"></span></a> </li>
-						<li class="menu-item-simple-parent"> <a href="../index.html#about-section">About <span class="fa fa-map-marker"></span></a> </li>
-						<li class="menu-item-simple-parent"> <a href="../index.html#blog-section">Blog <span class="fa fa-map-marker"></span></a> </li>
-						<li class="menu-item-simple-parent"> <a href="../index.html#contact-section">Contact <span class="fa fa-map-marker"></span></a> </li>
-					</ul>
-				</nav>
-			</div>
-			<div id="main">
-				<section id="primary" class="content-full-width">
-					<div class="dt-sc-hr-invisible-small"></div>
-					<div class="fullwidth-section">
-						<div class="container">
-							<div class="main-title pullDown" data-animation="pulicolDown" data-delay="100">
-								<h2 class="aligncenter"> Art Gallery </h2>
-								<p>“ Art washes away from the soul the dust of everyday life.” — Pablo Picasso</p>
-							</div>
-						</div>
-						<div class="dt-sc-sorting-container"> 
-							<a onclick="goToHome()" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn active-sort" data-animation="fadeIn" data-delay="100"><span class="fa fa-home" style="font-size:18px; color: blueviolet;"></span></a> 
-							<a data-filter="*" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn active-sort" data-animation="fadeIn" data-delay="100">All</a> 
-							<a data-filter=".landscape" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn" data-animation="fadeIn" data-delay="200">Landscape</a> 
-							<a data-filter=".portrait" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn" data-animation="fadeIn" data-delay="300">Portrait</a> 
-							<a data-filter=".abstract" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn" data-animation="fadeIn" data-delay="400">Abstract</a> 
-							<a data-filter=".still-life" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn" data-animation="fadeIn" data-delay="500">Still life</a>
-							<!-- <a data-filter=".indian" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn" data-animation="fadeIn" data-delay="500">Indian</a>
-							<a data-filter=".digital" href="#" class="dt-sc-tooltip-top type1 dt-sc-button fadeIn" data-animation="fadeIn" data-delay="500">Digital</a>  -->
-						</div>
+  <!-- Intro preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-center">
+      <span class="preloader-mark">P</span>
+      <span class="preloader-name">Prakash</span>
+    </div>
+    <div class="preloader-meta">
+      <span>Art gallery</span>
+      <span id="preloader-count">00</span>
+    </div>
+    <div class="preloader-progress"><span id="preloader-bar"></span></div>
+  </div>
 
-						
+  <header class="site-header" id="site-header">
+    <div class="container nav">
+      <a class="brand" href="../index.html" aria-label="Prakash — home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>Prakash</span>
+      </a>
 
-						<div class="portfolio-fullwidth">
-							<div class="portfolio-grid">
-								<div class="dt-sc-portfolio-container isotope" style="position: relative; overflow: hidden; height: 366px;">
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="index.html" aria-current="page">Art gallery</a></li>
+          <li><a href="../blogs/index.html">Blogs</a></li>
+          <li><a href="../resume/index.html">Resume</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
 
-									<!-- Painting Starts from here -->
-									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
-										<figure> <img src="../images/gallery/Paintings_2022_1.jpeg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings_2022_1.jpeg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Portrait</h5>
-														<p>August 28, 2022</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
-										<figure> <img src="../images/gallery/Paintings(43).jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(43).jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Portrait</h5>
-														<p>October 22, 2017</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
-										<figure> <img src="../images/gallery/sktech_1.jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/sktech_1.jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Portrait</h5>
-														<p>May 26, 2016</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio landscape dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
-										<figure> <img src="images/portfolio-images/Paintings(1).jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="images/portfolio-images/Paintings(1).jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Landscape</h5>
-														<p>February 20, 2008</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio landscape dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
-										<figure> <img src="../images/gallery/Paintings(12).jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(12).jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Landscape</h5>
-														<p>May 10, 2009</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
-										<figure> <img src="../images/gallery/Paintings(14).jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(14).jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Portrait</h5>
-														<p>September 17, 2009</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio landscape dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
-										<figure> <img src="../images/gallery/Paintings(13).jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(13).jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Landscape</h5>
-														<p>August 10, 2009</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio landscape dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
-										<figure> <img src="../images/gallery/Paintings(15).jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(15).jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Landscape</h5>
-														<p>October 12, 2009</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
-										<figure> <img src="../images/gallery/Paintings(3).jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(3).jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Portrait</h5>
-														<p>November 26, 2008</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
-										<figure> <img src="../images/gallery/Paintings(34).jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(34).jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Portrait</h5>
-														<p>November 26, 2008</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio still-life dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(0px, 244px, 0px);">
-										<figure> <img src="../images/gallery/Paintings(11).jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(11).jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Still Life</h5>
-														<p>December 15, 2007</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio landscape dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
-										<figure> <img src="../images/gallery/Paintings(5).jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/Paintings(5).jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Landscape</h5>
-														<p>March 05, 2012</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio portrait abstract landscapes dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(864px, 0px, 0px); opacity: 1;">
-										<figure> <img src="../images/gallery/pen_1.jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="../images/gallery/pen_1.jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Abstract</h5>
-														<p>August 16, 2020</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									
-									
-									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(0px, 0px, 0px); opacity: 1;">
-										<figure> <img src="images/portfolio-images/img-1.jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="images/portfolio-images/img-1.jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Portrait</h5>
-														<p>December 15, 2018</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(1296px, 0px, 0px); opacity: 1;">
-										<figure> <img src="images/portfolio-images/img-4.jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="images/portfolio-images/img-4.jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Portrait</h5>
-														<p>March 03, 2018</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio abstract landscape dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(0px, 122px, 0px); opacity: 1;">
-										<figure> <img src="images/portfolio-images/img-5.jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="images/portfolio-images/img-5.jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Abstract</h5>
-														<p>December 16, 2017</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
-									<div class="portfolio portrait dt-sc-one-fourth isotope-item" style="position: absolute; left: 0px; top: 0px; transform: translate3d(432px, 122px, 0px); opacity: 1;">
-										<figure> <img src="images/portfolio-images/img-6.jpg" alt="" title="">
-											<figcaption>
-												<div class="portfolio-detail">
-													<div class="views">
-														<a class="fa fa-camera-retro" data-gal="prettyPhoto[gallery]" href="images/portfolio-images/img-6.jpg"></a><span>17</span> </div>
-													<div class="portfolio-title">
-														<h5>Portrait</h5>
-														<p>April 06, 2019</p>
-													</div>
-												</div>
-											</figcaption>
-										</figure>
-									</div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch to dark mode">
+          <span class="theme-toggle-knob" aria-hidden="true">
+            <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+            <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          </span>
+        </button>
+        <a href="../index.html#contact" class="btn btn--primary nav-cta">Let's talk</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="nav-links" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-									
-								</div>
-							</div>
-						</div>
-					</div>
-				</section>
-				<footer id="footer" class="fadeIn" data-animation="fadeIn" data-delay="100">
-					<div class="container">
-					  <div class="copyright">
-						<ul class="footer-links">
-						  <li>
-							<a href="https://twitter.com/Rabidas_Prakash" target="_blank">
-								<span class="fa fa-twitter" style="font-size:36px"></span>
-							  </a>
-						  </li>
-						  <li>
-							<a href="https://www.facebook.com/light144/" target="_blank">
-								<span class="fa fa-facebook-official" style="font-size:36px"></span>
-							  </a>
-						  </li>
-						  <li>
-							<a href="https://www.instagram.com/__prakash_r__/" target="_blank">
-								<span class="fa fa-instagram" style="font-size:36px"></span>
-							  </a>
-						  </li>
-						  <li>
-							<a href="https://www.linkedin.com/in/prakash144/" target="_blank">
-								<span class="fa fa-linkedin-square" style="font-size:36px"></span>
-							  </a>
-						  </li>
-						</ul>
-						<p>Copyright © <script>
-							document.write(new Date().getFullYear());
-						  </script> <a href="../index.html">PrakashRabidas.in</a> - All Rights Reserved. </p>
-					  </div>
-					</div>
-				  </footer>
-			</div>
-		</div>
-	</div>
-	<script src="js/jquery-1.11.2.min.js" type="text/javascript"></script>
-	<script src="js/jquery.inview.js" type="text/javascript"></script>
-	<script src="js/jquery.viewport.js" type="text/javascript"></script>
-	<script type="text/javascript" src="js/jquery.isotope.min.js"></script>
-	<script src="js/jsplugins.js" type="text/javascript"></script>
-	<script src="js/jquery.prettyPhoto.js" type="text/javascript"></script>
-	<script src="js/jquery.validate.min.js" type="text/javascript"></script>
-	<script src="js/jquery.tipTip.minified.js" type="text/javascript"></script>
-	<script type="text/javascript" src="js/jquery.bxslider.min.js"></script>
-	<script src="js/controlpanel.js" type="text/javascript"></script>
-	<script src="js/custom.js"></script> <a href="#" id="toTop" style="display: none;"><span id="toTopHover"></span><span id="toTopHover" style="opacity: 0;"></span>To Top</a>
-	<div id="tiptip_holder" style="margin: 241px 0px 0px 1141px; display: none;" class="tip_top">
-		<div id="tiptip_arrow" style="margin-left: 13.5px; margin-top: 42px;">
-			<div id="tiptip_arrow_inner"></div>
-		</div>
-		<!-- <div id="tiptip_content">08</div> -->
-	</div>
-	<grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration> <a href="#" id="toTop">To Top</a></body>
-	
+  <main id="main">
+    <section class="gallery-hero">
+      <div class="container">
+        <nav class="breadcrumb reveal" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Art gallery</span>
+        </nav>
+        <h1 class="gallery-title reveal" data-delay="1">art <span>gallery</span></h1>
+        <p class="gallery-quote reveal" data-delay="2">
+          &ldquo;Art washes away from the soul the dust of everyday life.&rdquo; — Pablo Picasso
+        </p>
+        <p class="gallery-intro reveal" data-delay="2">
+          A collection of my sketches and paintings — portraits, landscapes, wildlife, still life and abstract studies
+          made with pencil, pen, watercolour and acrylic over the years.
+        </p>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-label="Artworks">
+      <div class="container">
+        <div class="filter-bar reveal" role="group" aria-label="Filter artworks">
+          <div class="filters">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All <span>25</span></button>
+          <button class="filter-btn" type="button" data-filter="portrait" aria-pressed="false">Portrait <span>10</span></button>
+          <button class="filter-btn" type="button" data-filter="landscape" aria-pressed="false">Landscape <span>9</span></button>
+          <button class="filter-btn" type="button" data-filter="wildlife" aria-pressed="false">Wildlife <span>1</span></button>
+          <button class="filter-btn" type="button" data-filter="sketch" aria-pressed="false">Sketch <span>2</span></button>
+          <button class="filter-btn" type="button" data-filter="still-life" aria-pressed="false">Still life <span>2</span></button>
+          <button class="filter-btn" type="button" data-filter="abstract" aria-pressed="false">Abstract <span>1</span></button>
+          </div>
+          <p class="filter-count" id="filter-count" aria-live="polite">Showing all 25 artworks</p>
+        </div>
+
+        <div class="art-grid" id="art-grid">
+        <button class="gallery-card reveal" type="button"
+          data-category="portrait"
+          data-full="../images/gallery/Paintings_2022_1.jpeg"
+          data-full-webp="../images/gallery/Paintings_2022_1.webp"
+          data-title="Portrait, 2022"
+          data-caption="August 28, 2022"
+          data-tag="Portrait">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings_2022_1.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings_2022_1.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings_2022_1.jpeg" alt="Portrait painting from 2022 by Prakash" width="1194" height="1662" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Portrait, 2022</strong><span class="gallery-tag">August 28, 2022</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="portrait"
+          data-full="../images/gallery/Paintings(43).jpg"
+          data-full-webp="../images/gallery/Paintings(43).webp"
+          data-title="Portrait, 2017"
+          data-caption="October 22, 2017"
+          data-tag="Portrait">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(43).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(43).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(43).jpg" alt="Portrait painting from 2017 by Prakash" width="1026" height="1409" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Portrait, 2017</strong><span class="gallery-tag">October 22, 2017</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="portrait"
+          data-full="../images/gallery/sktech_1.jpg"
+          data-full-webp="../images/gallery/sktech_1.webp"
+          data-title="Portrait, 2016"
+          data-caption="May 26, 2016"
+          data-tag="Portrait">
+          <picture>
+            <source srcset="../images/gallery/thumbs/sktech_1.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/sktech_1.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/sktech_1.jpg" alt="Portrait artwork from 2016 by Prakash" width="720" height="960" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Portrait, 2016</strong><span class="gallery-tag">May 26, 2016</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="portrait"
+          data-full="../images/gallery/Paintings(14).jpg"
+          data-full-webp="../images/gallery/Paintings(14).webp"
+          data-title="Portrait, 2009"
+          data-caption="September 17, 2009"
+          data-tag="Portrait">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(14).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(14).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(14).jpg" alt="Portrait painting from 2009 by Prakash" width="1390" height="1757" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Portrait, 2009</strong><span class="gallery-tag">September 17, 2009</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="portrait"
+          data-full="../images/gallery/Paintings(3).jpg"
+          data-full-webp="../images/gallery/Paintings(3).webp"
+          data-title="Portrait, 2008"
+          data-caption="November 26, 2008"
+          data-tag="Portrait">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(3).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(3).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(3).jpg" alt="Portrait painting from 2008 by Prakash" width="1394" height="1716" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Portrait, 2008</strong><span class="gallery-tag">November 26, 2008</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="portrait"
+          data-full="../images/gallery/Paintings(34).jpg"
+          data-full-webp="../images/gallery/Paintings(34).webp"
+          data-title="Portrait study"
+          data-caption="November 26, 2008"
+          data-tag="Portrait">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(34).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(34).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(34).jpg" alt="Portrait study artwork by Prakash" width="995" height="1229" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Portrait study</strong><span class="gallery-tag">November 26, 2008</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="portrait"
+          data-full="../images/gallery/lady-in-black.jpg"
+          data-full-webp="../images/gallery/lady-in-black.webp"
+          data-title="Lady in black"
+          data-caption=""
+          data-tag="Portrait">
+          <picture>
+            <source srcset="../images/gallery/thumbs/lady-in-black.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/lady-in-black.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/lady-in-black.jpg" alt="Painting of a woman in a black hat with red lips by Prakash" width="500" height="800" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Lady in black</strong><span class="gallery-tag">Portrait</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="portrait"
+          data-full="../images/gallery/monochrome-muse.jpg"
+          data-full-webp="../images/gallery/monochrome-muse.webp"
+          data-title="Monochrome muse"
+          data-caption=""
+          data-tag="Portrait">
+          <picture>
+            <source srcset="../images/gallery/thumbs/monochrome-muse.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/monochrome-muse.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/monochrome-muse.jpg" alt="Monochrome watercolour portrait of a woman by Prakash" width="600" height="514" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Monochrome muse</strong><span class="gallery-tag">Portrait</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="portrait"
+          data-full="../images/gallery/blush-portrait.jpg"
+          data-full-webp="../images/gallery/blush-portrait.webp"
+          data-title="Blush portrait"
+          data-caption=""
+          data-tag="Portrait">
+          <picture>
+            <source srcset="../images/gallery/thumbs/blush-portrait.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/blush-portrait.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/blush-portrait.jpg" alt="Expressive portrait painting of a woman in soft pink and gold tones by Prakash" width="600" height="750" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Blush portrait</strong><span class="gallery-tag">Portrait</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="portrait"
+          data-full="../images/gallery/red-lips-study.jpg"
+          data-full-webp="../images/gallery/red-lips-study.webp"
+          data-title="Red lips study"
+          data-caption=""
+          data-tag="Portrait">
+          <picture>
+            <source srcset="../images/gallery/thumbs/red-lips-study.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/red-lips-study.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/red-lips-study.jpg" alt="Watercolour portrait study of a woman with red lips by Prakash" width="345" height="215" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Red lips study</strong><span class="gallery-tag">Portrait</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="sketch"
+          data-full="../images/gallery/Paintings(40).jpg"
+          data-full-webp="../images/gallery/Paintings(40).webp"
+          data-title="Pencil portrait"
+          data-caption="Pencil on paper"
+          data-tag="Sketch">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(40).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(40).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(40).jpg" alt="Pencil portrait sketch of a woman by Prakash" width="718" height="913" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Pencil portrait</strong><span class="gallery-tag">Pencil on paper</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="sketch"
+          data-full="../images/gallery/divine-line-art.jpg"
+          data-full-webp="../images/gallery/divine-line-art.webp"
+          data-title="Divine line art"
+          data-caption=""
+          data-tag="Sketch">
+          <picture>
+            <source srcset="../images/gallery/thumbs/divine-line-art.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/divine-line-art.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/divine-line-art.jpg" alt="Line drawing of a Hindu deity in black ink by Prakash" width="1811" height="2507" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Divine line art</strong><span class="gallery-tag">Sketch</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="landscape"
+          data-full="../images/gallery/Paintings(32).jpg"
+          data-full-webp="../images/gallery/Paintings(32).webp"
+          data-title="Evening by the river"
+          data-caption=""
+          data-tag="Landscape">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(32).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(32).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(32).jpg" alt="Landscape painting of a boat and palm trees at sunset by Prakash" width="1875" height="1566" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Evening by the river</strong><span class="gallery-tag">Landscape</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="landscape"
+          data-full="../images/gallery/Paintings(6).jpg"
+          data-full-webp="../images/gallery/Paintings(6).webp"
+          data-title="Boats on the river"
+          data-caption=""
+          data-tag="Landscape">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(6).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(6).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(6).jpg" alt="Landscape painting of boats on a green river by Prakash" width="1294" height="1622" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Boats on the river</strong><span class="gallery-tag">Landscape</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="landscape"
+          data-full="../images/gallery/Paintings(7).jpg"
+          data-full-webp="../images/gallery/Paintings(7).webp"
+          data-title="Riverside houses"
+          data-caption=""
+          data-tag="Landscape">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(7).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(7).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(7).jpg" alt="Landscape painting of riverside houses and trees by Prakash" width="1348" height="1755" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Riverside houses</strong><span class="gallery-tag">Landscape</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="landscape"
+          data-full="../images/gallery/Paintings(8).jpg"
+          data-full-webp="../images/gallery/Paintings(8).webp"
+          data-title="Tree by the lake"
+          data-caption=""
+          data-tag="Landscape">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(8).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(8).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(8).jpg" alt="Landscape painting of a tree by a lake by Prakash" width="1364" height="1793" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Tree by the lake</strong><span class="gallery-tag">Landscape</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="landscape"
+          data-full="../images/gallery/Paintings(13).jpg"
+          data-full-webp="../images/gallery/Paintings(13).webp"
+          data-title="Landscape, August 2009"
+          data-caption="August 10, 2009"
+          data-tag="Landscape">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(13).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(13).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(13).jpg" alt="Landscape painting from August 2009 by Prakash" width="1293" height="1607" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Landscape, August 2009</strong><span class="gallery-tag">August 10, 2009</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="landscape"
+          data-full="../images/gallery/Paintings(15).jpg"
+          data-full-webp="../images/gallery/Paintings(15).webp"
+          data-title="Landscape, October 2009"
+          data-caption="October 12, 2009"
+          data-tag="Landscape">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(15).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(15).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(15).jpg" alt="Landscape painting from October 2009 by Prakash" width="2294" height="1449" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Landscape, October 2009</strong><span class="gallery-tag">October 12, 2009</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="landscape"
+          data-full="../images/gallery/Paintings(5).jpg"
+          data-full-webp="../images/gallery/Paintings(5).webp"
+          data-title="Landscape, 2012"
+          data-caption="March 05, 2012"
+          data-tag="Landscape">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(5).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(5).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(5).jpg" alt="Landscape painting from 2012 by Prakash" width="1363" height="1829" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Landscape, 2012</strong><span class="gallery-tag">March 05, 2012</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="landscape"
+          data-full="../images/gallery/sunset-boat.jpg"
+          data-full-webp="../images/gallery/sunset-boat.webp"
+          data-title="Sunset boat"
+          data-caption=""
+          data-tag="Landscape">
+          <picture>
+            <source srcset="../images/gallery/thumbs/sunset-boat.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/sunset-boat.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/sunset-boat.jpg" alt="Colourful painting of a boat on the water at sunset by Prakash" width="600" height="488" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Sunset boat</strong><span class="gallery-tag">Landscape</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="landscape"
+          data-full="../images/gallery/harbour-sunset.jpg"
+          data-full-webp="../images/gallery/harbour-sunset.webp"
+          data-title="Harbour at sunset"
+          data-caption=""
+          data-tag="Landscape">
+          <picture>
+            <source srcset="../images/gallery/thumbs/harbour-sunset.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/harbour-sunset.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/harbour-sunset.jpg" alt="Painting of boats and a jetty on golden water at sunset by Prakash" width="600" height="415" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Harbour at sunset</strong><span class="gallery-tag">Landscape</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="still-life"
+          data-full="../images/gallery/Paintings(11).jpg"
+          data-full-webp="../images/gallery/Paintings(11).webp"
+          data-title="Still life"
+          data-caption="December 15, 2007"
+          data-tag="Still life">
+          <picture>
+            <source srcset="../images/gallery/thumbs/Paintings(11).avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/Paintings(11).webp" type="image/webp">
+            <img src="../images/gallery/thumbs/Paintings(11).jpg" alt="Still life painting from 2007 by Prakash" width="1881" height="1586" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Still life</strong><span class="gallery-tag">December 15, 2007</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="wildlife"
+          data-full="../images/gallery/tiger-in-the-wild.jpg"
+          data-full-webp="../images/gallery/tiger-in-the-wild.webp"
+          data-title="Tiger in the wild"
+          data-caption=""
+          data-tag="Wildlife">
+          <picture>
+            <source srcset="../images/gallery/thumbs/tiger-in-the-wild.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/tiger-in-the-wild.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/tiger-in-the-wild.jpg" alt="Painting of a tiger resting in a green meadow by Prakash" width="2207" height="1569" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Tiger in the wild</strong><span class="gallery-tag">Wildlife</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="still-life"
+          data-full="../images/gallery/sunflowers.jpg"
+          data-full-webp="../images/gallery/sunflowers.webp"
+          data-title="Sunflowers"
+          data-caption=""
+          data-tag="Still life">
+          <picture>
+            <source srcset="../images/gallery/thumbs/sunflowers.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/sunflowers.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/sunflowers.jpg" alt="Painting of bright yellow sunflowers by Prakash" width="600" height="413" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Sunflowers</strong><span class="gallery-tag">Still life</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+
+        <button class="gallery-card reveal" type="button"
+          data-category="abstract"
+          data-full="../images/gallery/pen_1.jpg"
+          data-full-webp="../images/gallery/pen_1.webp"
+          data-title="Abstract study"
+          data-caption="August 16, 2020"
+          data-tag="Abstract">
+          <picture>
+            <source srcset="../images/gallery/thumbs/pen_1.avif" type="image/avif">
+            <source srcset="../images/gallery/thumbs/pen_1.webp" type="image/webp">
+            <img src="../images/gallery/thumbs/pen_1.jpg" alt="Abstract pen artwork from 2020 by Prakash" width="1792" height="2609" loading="lazy" decoding="async">
+          </picture>
+          <span class="gallery-card-cap">
+            <span class="gallery-cap-text"><strong>Abstract study</strong><span class="gallery-tag">August 16, 2020</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </span>
+        </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-wrap">
+      <div class="container">
+        <div class="cta reveal">
+          <span class="eyebrow">like what you see?</span>
+          <h2 class="cta-title">let's connect</h2>
+          <p class="cta-copy">
+            Interested in a commissioned piece or just want to say hello? I'd love to hear from you.
+          </p>
+          <div class="cta-actions">
+            <a href="mailto:prakash.rabidas2@gmail.com" class="btn btn--light">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              Email me
+            </a>
+            <a href="../index.html#contact" class="btn btn--outline-light">Back to portfolio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="../index.html" aria-label="Prakash — home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>Prakash</span>
+      </a>
+
+      <ul class="footer-links">
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#services">What I do</a></li>
+        <li><a href="../index.html#experience">Experience</a></li>
+        <li><a href="index.html">Art gallery</a></li>
+        <li><a href="../blogs/index.html">Blogs</a></li>
+        <li><a href="../resume/index.html">Resume</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+
+      <div class="socials">
+        <a href="https://twitter.com/Rabidas_Prakash" target="_blank" rel="noopener" aria-label="Twitter / X">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-7.3 8.3L23.3 22h-6.9l-5.4-7-6.2 7H1.7l7.9-8.9L1 2h7.1l4.9 6.5L18.9 2Zm-1.2 18h1.9L7.4 3.9H5.4L17.7 20Z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/__prakash_r__/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://www.facebook.com/light144/" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.5l.5-3H13v-2c0-.6.4-1 1-1Z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/prkash/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H4V20h2.94V8.5ZM5.47 4a1.72 1.72 0 1 0 0 3.44 1.72 1.72 0 0 0 0-3.44ZM20 13.4c0-3.1-1.66-4.54-3.87-4.54-1.79 0-2.6.98-3.05 1.67V8.5H10.2c.04.85 0 11.5 0 11.5h2.88v-6.42c0-.34.03-.68.13-.92.27-.68.9-1.38 1.94-1.38 1.37 0 1.92 1.04 1.92 2.57V20H20v-6.6Z"/></svg>
+        </a>
+        <a href="https://github.com/prakash144/" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.73.81 1.18 1.84 1.18 3.1 0 4.41-2.69 5.39-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        </a>
+      </div>
+
+      <p class="footer-copy">Copyright &copy; <span id="year">2026</span> PrakashRabidas.in — All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Artwork preview" hidden>
+    <button class="lightbox-btn lightbox-close" type="button" id="lightbox-close" aria-label="Close artwork preview">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button class="lightbox-btn lightbox-prev" type="button" id="lightbox-prev" aria-label="Previous artwork">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" id="lightbox-img" alt="">
+      <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-btn lightbox-next" type="button" id="lightbox-next" aria-label="Next artwork">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+  </div>
+
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FFJ14QM7T8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-FFJ14QM7T8');
+  </script>
+</body>
 </html>

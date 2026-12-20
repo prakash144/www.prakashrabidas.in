@@ -1,0 +1,111 @@
+/* 404 page — extends css/style.css */
+
+.not-found {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(56px, 9vw, 110px) 0 clamp(72px, 10vw, 128px);
+  isolation: isolate;
+  text-align: center;
+}
+
+.not-found::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 620px;
+  height: 620px;
+  top: -320px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(91, 98, 214, 0.16), transparent 68%);
+  pointer-events: none;
+}
+
+.not-found::before {
+  animation: notFoundOrb 11s ease-in-out infinite;
+}
+
+@keyframes notFoundOrb {
+  0%,
+  100% {
+    transform: translateX(-50%) translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translateX(-50%) translate3d(-26px, 22px, 0) scale(1.06);
+  }
+}
+
+.not-found-code {
+  font-family: var(--font-display);
+  font-size: clamp(8rem, 30vw, 20rem);
+  font-weight: 700;
+  line-height: 0.78;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+  margin-bottom: clamp(28px, 3.4vw, 48px);
+  animation: codeFloat 6s ease-in-out 1s infinite;
+}
+
+@keyframes codeFloat {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.not-found-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5.5vw, 4.6rem);
+  font-weight: 700;
+  line-height: 0.98;
+  color: var(--ink);
+}
+
+.not-found-title em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.not-found-copy {
+  max-width: 520px;
+  margin: 20px auto 0;
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.not-found-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 22px;
+  margin-top: 34px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line-soft);
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 0.9rem;
+}
+
+.not-found-links a {
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
+.not-found-links a:hover {
+  color: var(--accent-strong);
+}
+
+@media (max-width: 480px) {
+  .not-found-actions .btn {
+    width: 100%;
+  }
+}
